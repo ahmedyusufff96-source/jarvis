@@ -104,6 +104,7 @@ export function Screen({
   );
   const body = scroll ? (
     <ScrollView
+      style={styles.scroller}
       contentContainerStyle={[styles.scroll, { paddingBottom: footer ? space.xl : insets.bottom + 110 }, contentStyle]}
       keyboardShouldPersistTaps="handled"
       showsVerticalScrollIndicator={false}
@@ -463,7 +464,10 @@ export function Empty({ icon, title, body, action }: { icon: IconName; title: st
 export const styles = StyleSheet.create({
   screen: { flex: 1, backgroundColor: colors.bg },
   column: { flex: 1, width: '100%', maxWidth: 560, alignSelf: 'center' },
+  // The header must stay above (and tappable over) scrolled content.
+  scroller: { flex: 1, overflow: 'hidden' },
   topBar: {
+    zIndex: 2,
     flexDirection: 'row',
     alignItems: 'center',
     justifyContent: 'space-between',

@@ -1,5 +1,4 @@
-import { Tabs } from 'expo-router/js-tabs';
-import type { BottomTabBarProps } from 'expo-router/build/react-navigation/bottom-tabs';
+import { Tabs, type BottomTabBarProps } from 'expo-router/js-tabs';
 import { BlurView } from 'expo-blur';
 import { Platform, Pressable, StyleSheet, Text, View } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
@@ -16,7 +15,7 @@ const TABS: Record<string, { label: string; icon: string }> = {
   you: { label: 'You', icon: 'user' },
 };
 
-function TabBar({ state, navigation }: BottomTabBarProps) {
+function TabBar({ state, emitter, navigateToTab }: BottomTabBarProps) {
   const insets = useSafeAreaInsets();
   const Bg = Platform.OS === 'ios' ? BlurView : View;
   return (
@@ -33,10 +32,10 @@ function TabBar({ state, navigation }: BottomTabBarProps) {
               accessibilityState={{ selected: focused }}
               accessibilityLabel={meta.label}
               onPress={() => {
-                const e = navigation.emit({ type: 'tabPress', target: route.key, canPreventDefault: true });
+                const e = emitter.emit({ type: 'tabPress', target: route.key, canPreventDefault: true });
                 if (!focused && !e.defaultPrevented) {
                   haptic('select');
-                  navigation.navigate(route.name);
+                  navigateToTab(route.key);
                 }
               }}
               style={s.tab}

@@ -7,7 +7,7 @@ You answer a short assessment. Ascension builds a personal plan from 36 evidence
 ![Onboarding and Today](docs/preview-1.png)
 ![Plan, compare, check-in, record](docs/preview-2.png)
 
-React Native + Expo SDK 57 · TypeScript · Expo Router · Zustand · Supabase (optional).
+React Native + Expo SDK 58 · TypeScript · Expo Router · Zustand · Supabase (optional).
 
 ---
 

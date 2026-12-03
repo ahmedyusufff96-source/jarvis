@@ -2,7 +2,7 @@
 // kindly, pointed to support, and the gate stays closed on this device.
 import { router } from 'expo-router';
 import { useRef, useState } from 'react';
-import { TextInput, View } from 'react-native';
+import { TextInput, View, type TextInputInstance } from 'react-native';
 
 import { Body, Button, Card, Empty, Label, Row, Screen, Title, styles as ui } from '../../components/ui';
 import { ageOn, todayISO } from '../../engine/dates';
@@ -22,8 +22,8 @@ export default function AgeGate() {
   const [m, setM] = useState('');
   const [y, setY] = useState('');
   const [error, setError] = useState<string | null>(null);
-  const mRef = useRef<TextInput>(null);
-  const yRef = useRef<TextInput>(null);
+  const mRef = useRef<TextInputInstance>(null);
+  const yRef = useRef<TextInputInstance>(null);
 
   if (blocked) {
     return (
@@ -54,7 +54,7 @@ export default function AgeGate() {
     router.push('/onboarding/disclaimer');
   };
 
-  const box = (value: string, set: (v: string) => void, placeholder: string, max: number, next?: React.RefObject<TextInput | null>, ref?: React.RefObject<TextInput | null>, flex = 1) => (
+  const box = (value: string, set: (v: string) => void, placeholder: string, max: number, next?: React.RefObject<TextInputInstance | null>, ref?: React.RefObject<TextInputInstance | null>, flex = 1) => (
     <TextInput
       ref={ref}
       value={value}
