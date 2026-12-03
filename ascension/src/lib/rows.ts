@@ -56,7 +56,7 @@ export function planOps(plan: Plan, uid: string): Op[] {
       status: plan.status,
     }),
     ...ruleset.phases.map((ph, i) =>
-      up('plan_phases', 'plan_id,order', { plan_id: plan.id, user_id: uid, order: i, title: ph.title, start_day: ph.start_day, end_day: ph.end_day }),
+      up('plan_phases', 'plan_id,sort_order', { plan_id: plan.id, user_id: uid, sort_order: i, title: ph.title, start_day: ph.start_day, end_day: ph.end_day }),
     ),
     ...plan.modules.map((pm) =>
       up('plan_modules', 'plan_id,module_slug', {
