@@ -4,6 +4,9 @@ A 90-day self-improvement program for adults. It is built around habits instead 
 
 You answer a short assessment. Ascension builds a personal plan from 36 evidence-based modules across seven areas: Starting Point, Mindset, Facial Aesthetics (skin and grooming, never bone structure), Body, Diet, Skin & Hair, and Style. The plan runs in four phases: Foundation, Build, Refine and Peak. Each module tells you why it's there ("because you said…"). Every day you get a short checklist, a streak that forgives a missed day, private progress photos with a before/after slider, check-ins at Day 0/30/60/90, and a record of badges you've earned.
 
+![Onboarding and Today](docs/preview-1.png)
+![Plan, compare, check-in, record](docs/preview-2.png)
+
 React Native + Expo SDK 57 · TypeScript · Expo Router · Zustand · Supabase (optional).
 
 ---
