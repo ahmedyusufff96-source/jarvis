@@ -21,7 +21,7 @@ npx expo start          # i = iOS simulator, a = Android, w = web
 With no `.env`, the app runs in **on-device mode**. Everything works and nothing leaves the phone. To add accounts and sync, copy `.env.example` to `.env` and fill in the two Supabase values (see below).
 
 ```bash
-npm test                # 58 engine tests: rules, schedule, streaks, safety, nutrition
+npm test                # 61 engine tests: rules, schedule, streaks, safety, nutrition, plan spread
 npm run typecheck
 node scripts/gen-seed.mjs   # regenerate supabase/seed.sql after editing content
 ```
@@ -94,7 +94,7 @@ Change the JSON and you change the plan, no release needed for the logic. Versio
 ## What's real and what isn't yet
 
 - **Verified:**
-  - All 58 engine tests pass, and the type check is clean.
+  - All 61 engine tests pass, and the type check is clean. iOS and Android bundles compile (`expo export`); they have not been run on a device.
   - The web build runs and was driven end to end in a headless browser. That covered onboarding, the plan, ticking tasks, Day 0 and Day 14 check-ins, capturing two photos, dragging the compare slider, badges, targets and Support, with no runtime errors.
   - The migration, seed and RLS tests pass on Postgres 16.
 - **Not run here:** a native build on a real iPhone or Android device, and a real Supabase project (with OAuth providers, MFA and the deployed edge function). The code paths are written against the current SDKs, but they haven't been exercised end to end. Treat the first device run as the real test.
