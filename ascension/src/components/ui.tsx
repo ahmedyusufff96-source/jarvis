@@ -534,6 +534,7 @@ export const styles = StyleSheet.create({
   radioOn: { backgroundColor: colors.gold, borderColor: colors.gold },
   input: {
     minWidth: 0,
+    ...(Platform.OS === 'web' ? ({ outlineStyle: 'none' } as object) : null),
     height: 54,
     borderRadius: radius.md,
     borderWidth: 1,

@@ -1,3 +1,4 @@
+type FontVariant = 'lining-nums';
 // "Quiet luxury": near-black, off-white, one warm metallic accent.
 export const colors = {
   bg: '#0A0A0B',
@@ -33,9 +34,9 @@ export const fonts = {
 } as const;
 
 export const type = {
-  hero: { fontFamily: fonts.display, fontSize: 44, lineHeight: 48, letterSpacing: -0.5, color: colors.text },
-  title: { fontFamily: fonts.display, fontSize: 32, lineHeight: 36, letterSpacing: -0.3, color: colors.text },
-  heading: { fontFamily: fonts.display, fontSize: 24, lineHeight: 28, color: colors.text },
+  hero: { fontFamily: fonts.display, fontVariant: ['lining-nums'] as FontVariant[], fontSize: 44, lineHeight: 48, letterSpacing: -0.5, color: colors.text },
+  title: { fontFamily: fonts.display, fontVariant: ['lining-nums'] as FontVariant[], fontSize: 32, lineHeight: 36, letterSpacing: -0.3, color: colors.text },
+  heading: { fontFamily: fonts.display, fontVariant: ['lining-nums'] as FontVariant[], fontSize: 24, lineHeight: 28, color: colors.text },
   body: { fontFamily: fonts.body, fontSize: 15, lineHeight: 23, color: colors.textDim },
   bodyStrong: { fontFamily: fonts.bodyMedium, fontSize: 15, lineHeight: 22, color: colors.text },
   small: { fontFamily: fonts.body, fontSize: 13, lineHeight: 18, color: colors.muted },
@@ -47,7 +48,7 @@ export const type = {
     textTransform: 'uppercase' as const,
     color: colors.muted,
   },
-  number: { fontFamily: fonts.display, fontSize: 56, lineHeight: 58, color: colors.text },
+  number: { fontFamily: fonts.display, fontVariant: ['lining-nums'] as FontVariant[], fontSize: 56, lineHeight: 58, color: colors.text },
 } as const;
 
 export const categoryGlyph: Record<string, string> = {

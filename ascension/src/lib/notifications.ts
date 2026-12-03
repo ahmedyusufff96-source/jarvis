@@ -1,7 +1,7 @@
 // Gentle, infrequent, local-only reminders. No push server, no marketing,
 // no urgency. Rescheduled from scratch whenever settings change.
 
-import * as Notifications from 'expo-notifications';
+import type * as NotificationsT from 'expo-notifications';
 import { Platform } from 'react-native';
 
 import { addDays, daysBetween, parseISODate } from '../engine/dates';
@@ -9,6 +9,9 @@ import { isPhotoDay, MILESTONE_DAYS } from '../engine/schedule';
 import type { Reminders } from '../store/types';
 
 const supported = Platform.OS !== 'web';
+// Loaded lazily so the web bundle never touches the push-token machinery.
+// eslint-disable-next-line @typescript-eslint/no-require-imports
+const Notifications: typeof NotificationsT = supported ? require('expo-notifications') : (null as never);
 
 if (supported) {
   Notifications.setNotificationHandler({

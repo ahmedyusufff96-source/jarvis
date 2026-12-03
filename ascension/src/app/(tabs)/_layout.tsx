@@ -72,7 +72,7 @@ const s = StyleSheet.create({
     bottom: 0,
     borderTopWidth: StyleSheet.hairlineWidth,
     borderTopColor: colors.border,
-    backgroundColor: Platform.OS === 'ios' ? 'rgba(10,10,11,0.72)' : 'rgba(10,10,11,0.97)',
+    backgroundColor: Platform.OS === 'ios' ? 'rgba(10,10,11,0.72)' : '#0A0A0B',
   },
   inner: { flexDirection: 'row', maxWidth: 560, width: '100%', alignSelf: 'center', paddingTop: 10 },
   tab: { flex: 1, alignItems: 'center', gap: 4 },
