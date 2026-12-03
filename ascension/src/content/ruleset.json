@@ -1158,5 +1158,6 @@
     }
   ],
   "daily_task_cap": 6,
-  "once_task_window_days": 7
+  "once_task_window_days": 7,
+  "max_once_per_day": 2
 }

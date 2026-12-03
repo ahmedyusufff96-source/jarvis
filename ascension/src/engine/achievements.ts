@@ -76,11 +76,11 @@ export function progressFor(c: Criteria, f: ProgressFacts): { met: boolean; valu
 export function triggerSummary(c: Criteria, f: ProgressFacts): string {
   switch (c.type) {
     case 'tasks_done':
-      return `${f.tasksDone} actions completed`;
+      return `${f.tasksDone} action${f.tasksDone === 1 ? '' : 's'} completed`;
     case 'streak':
       return `Longest streak: ${f.longestStreak} days`;
     case 'show_up_days':
-      return `${f.showUpDays} showing-up days`;
+      return `${f.showUpDays} showing-up day${f.showUpDays === 1 ? '' : 's'}`;
     case 'milestone':
       return `Day ${c.day} check-in completed`;
     case 'comeback':

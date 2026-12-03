@@ -103,6 +103,7 @@ export interface Ruleset {
   ensure_every_category: boolean;
   phases: PhaseDef[];
   daily_task_cap: number;
+  max_once_per_day: number;
   once_task_window_days: number;
 }
 

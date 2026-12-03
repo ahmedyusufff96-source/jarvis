@@ -78,7 +78,7 @@ export function tasksForDate(
       if (!include) continue;
 
       let priority = 0;
-      if (t.cadence === 'once') priority += 50; // one-offs are time-boxed, surface them
+      if (t.cadence === 'once') priority += 25;
       if (t.carry) priority += 30;
       if (inOwnPhase) priority += 20;
       if (plan.focus_categories.includes(mod.category)) priority += 15;
@@ -90,10 +90,18 @@ export function tasksForDate(
   });
 
   candidates.sort((a, b) => b.priority - a.priority);
-  const picked = candidates.slice(0, ruleset.daily_task_cap).map((c) => c.task);
+  // Keystone habits first; at most a couple of one-offs a day so the
+  // recurring basics are never crowded out.
+  const once = candidates.filter((c) => c.task.cadence === 'once');
+  const recurring = candidates.filter((c) => c.task.cadence !== 'once');
+  const chosen = once.slice(0, ruleset.max_once_per_day);
+  for (const c of recurring) if (chosen.length < ruleset.daily_task_cap) chosen.push(c);
+  for (const c of once.slice(ruleset.max_once_per_day)) if (chosen.length < ruleset.daily_task_cap) chosen.push(c);
+  chosen.sort((a, b) => b.priority - a.priority);
+  const picked = chosen.map((c) => c.task);
   // Anything the user already ticked stays visible, even if the cap would drop it.
-  for (const c of candidates.slice(ruleset.daily_task_cap)) {
-    if (records[c.task.id]?.status === 'done') picked.push(c.task);
+  for (const c of candidates) {
+    if (!chosen.includes(c) && records[c.task.id]?.status === 'done') picked.push(c.task);
   }
   return picked;
 }
