@@ -1,5 +1,5 @@
 {
-  "ruleset_version": "1.0.0",
+  "ruleset_version": "1.1.0",
   "dimensions": [
     "skin",
     "fitness",
@@ -677,7 +677,18 @@
     {
       "module_slug": "why-reflection",
       "select_when": {
-        "always": true
+        "flags": [
+          "goal_mindset"
+        ]
+      },
+      "reason_text": "A filter for every habit in your plan: would it actually improve your life?"
+    },
+    {
+      "module_slug": "why-reflection",
+      "select_when": {
+        "confidence": [
+          "low"
+        ]
       },
       "reason_text": "A filter for every habit in your plan: would it actually improve your life?"
     },
@@ -719,7 +730,18 @@
     {
       "module_slug": "progress-not-perfection",
       "select_when": {
-        "always": true
+        "confidence": [
+          "low"
+        ]
+      },
+      "reason_text": "Every 90-day plan has bad weeks. This is how to keep them from becoming bad months."
+    },
+    {
+      "module_slug": "progress-not-perfection",
+      "select_when": {
+        "flags": [
+          "goal_mindset"
+        ]
       },
       "reason_text": "Every 90-day plan has bad weeks. This is how to keep them from becoming bad months."
     },
@@ -784,8 +806,16 @@
       "module_slug": "expression-presence",
       "select_when": {
         "confidence": [
-          "low",
-          "med"
+          "low"
+        ]
+      },
+      "reason_text": "Because you said meeting new people feels {answer:social_ease} — a relaxed face helps you feel as calm as you look."
+    },
+    {
+      "module_slug": "expression-presence",
+      "select_when": {
+        "flags": [
+          "goal_mindset"
         ]
       },
       "reason_text": "Because you said meeting new people feels {answer:social_ease} — a relaxed face helps you feel as calm as you look."
@@ -857,7 +887,28 @@
     {
       "module_slug": "mobility-recovery",
       "select_when": {
-        "always": true
+        "fitness": [
+          "med",
+          "high"
+        ]
+      },
+      "reason_text": "Recovery work keeps training comfortable and keeps you showing up."
+    },
+    {
+      "module_slug": "mobility-recovery",
+      "select_when": {
+        "flags": [
+          "desk"
+        ]
+      },
+      "reason_text": "Recovery work keeps training comfortable and keeps you showing up."
+    },
+    {
+      "module_slug": "mobility-recovery",
+      "select_when": {
+        "flags": [
+          "goal_body"
+        ]
       },
       "reason_text": "Recovery work keeps training comfortable and keeps you showing up."
     },
@@ -920,8 +971,16 @@
       "module_slug": "hydration",
       "select_when": {
         "diet": [
-          "low",
-          "med"
+          "low"
+        ]
+      },
+      "reason_text": "An easy win to stack onto breakfast."
+    },
+    {
+      "module_slug": "hydration",
+      "select_when": {
+        "flags": [
+          "goal_diet"
         ]
       },
       "reason_text": "An easy win to stack onto breakfast."
@@ -938,7 +997,18 @@
     {
       "module_slug": "eating-out",
       "select_when": {
-        "always": true
+        "flags": [
+          "goal_diet"
+        ]
+      },
+      "reason_text": "A healthy approach has to survive real life — including dinner with friends."
+    },
+    {
+      "module_slug": "eating-out",
+      "select_when": {
+        "diet": [
+          "med"
+        ]
       },
       "reason_text": "A healthy approach has to survive real life — including dinner with friends."
     },
@@ -973,8 +1043,16 @@
       "module_slug": "hair-care",
       "select_when": {
         "grooming": [
-          "low",
-          "med"
+          "low"
+        ]
+      },
+      "reason_text": "Because you said haircuts happen '{answer:grooming_routine}' — a regular cut does more than any product."
+    },
+    {
+      "module_slug": "hair-care",
+      "select_when": {
+        "flags": [
+          "goal_skin_hair"
         ]
       },
       "reason_text": "Because you said haircuts happen '{answer:grooming_routine}' — a regular cut does more than any product."
@@ -993,19 +1071,23 @@
       "select_when": {
         "always": true
       },
-      "reason_text": "Because you said your facial hair is: {answer:facial_hair}."
-    },
-    {
-      "module_slug": "shaving-beard",
-      "select_when": {
-        "always": true
-      },
       "reason_text": "Shaving or beard care — a few small changes mean less irritation."
     },
     {
       "module_slug": "body-skin",
       "select_when": {
-        "always": true
+        "flags": [
+          "goal_skin_hair"
+        ]
+      },
+      "reason_text": "Simple body-skin basics round out the routine."
+    },
+    {
+      "module_slug": "body-skin",
+      "select_when": {
+        "skin": [
+          "low"
+        ]
       },
       "reason_text": "Simple body-skin basics round out the routine."
     },
@@ -1030,8 +1112,16 @@
       "module_slug": "capsule-wardrobe",
       "select_when": {
         "style": [
-          "low",
-          "med"
+          "low"
+        ]
+      },
+      "reason_text": "A small set of reliable basics means getting dressed takes no thought."
+    },
+    {
+      "module_slug": "capsule-wardrobe",
+      "select_when": {
+        "flags": [
+          "goal_style"
         ]
       },
       "reason_text": "A small set of reliable basics means getting dressed takes no thought."
@@ -1059,8 +1149,7 @@
       "module_slug": "body-language",
       "select_when": {
         "confidence": [
-          "low",
-          "med"
+          "low"
         ]
       },
       "reason_text": "Because you said meeting new people feels {answer:social_ease} — presence is mostly attention, and attention is learnable."
@@ -1159,5 +1248,15 @@
   ],
   "daily_task_cap": 6,
   "once_task_window_days": 7,
-  "max_once_per_day": 2
+  "max_once_per_day": 2,
+  "daily_anchor": {
+    "min_carry_daily_tasks": 3,
+    "modules": [
+      "move-daily",
+      "sleep-foundations",
+      "skincare-basics",
+      "plate-basics"
+    ],
+    "reason": "A light daily anchor. You're already doing well here, so think of it as upkeep, not a fix."
+  }
 }

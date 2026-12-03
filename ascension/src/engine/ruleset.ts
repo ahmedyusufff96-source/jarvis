@@ -138,6 +138,24 @@ export function selectModules(
     }
   }
 
+  // Daily anchor: a plan made only of weekly and one-off work leaves empty
+  // days, so top up with keystone habits until enough daily tasks carry
+  // through all four phases.
+  const anchor = ruleset.daily_anchor;
+  if (anchor) {
+    const carryDaily = () =>
+      [...chosen.keys()].reduce(
+        (n, slug) => n + (bySlug.get(slug)?.tasks.filter((t) => t.cadence === 'daily' && t.carry).length ?? 0),
+        0,
+      );
+    for (const slug of anchor.modules) {
+      if (carryDaily() >= anchor.min_carry_daily_tasks) break;
+      const mod = bySlug.get(slug);
+      if (!mod || chosen.has(slug) || isExcluded(mod, ruleset, ev)) continue;
+      chosen.set(slug, { module_slug: slug, phase: mod.phase, recommended_reason: anchor.reason });
+    }
+  }
+
   // Keep library order (which is phase-then-curriculum order) for a stable, readable plan.
   return library.modules.filter((m) => chosen.has(m.slug)).map((m) => chosen.get(m.slug)!);
 }

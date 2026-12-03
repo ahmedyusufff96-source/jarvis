@@ -104,6 +104,8 @@ export interface Ruleset {
   phases: PhaseDef[];
   daily_task_cap: number;
   max_once_per_day: number;
+  /** Every plan keeps at least this many carry-forward daily habits, so no day is empty. */
+  daily_anchor?: { min_carry_daily_tasks: number; modules: string[]; reason: string };
   once_task_window_days: number;
 }
 

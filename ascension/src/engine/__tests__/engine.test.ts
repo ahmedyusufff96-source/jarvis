@@ -169,6 +169,35 @@ describe('ruleset evaluator', () => {
   });
 });
 
+describe('personalisation spread', () => {
+  // Answer every single-choice question with its first / middle / last option.
+  const pick = (idx: (n: number) => number): Answers =>
+    Object.fromEntries(
+      ruleset.questions.filter((q) => q.type !== 'multi' && q.choices?.length).map((q) => [q.key, q.choices[idx(q.choices.length)].value]),
+    );
+  const size = (a: Answers) => generatePlan(ruleset, library, a, { id: 't' }).plan.modules.length;
+
+  it('is a real selection, not the whole library', () => {
+    const sizes = [pick(() => 0), pick((n) => Math.floor(n / 2)), pick((n) => n - 1), {}].map(size);
+    for (const n of sizes) expect(n).toBeLessThan(library.modules.length - 2);
+    expect(Math.max(...sizes) - Math.min(...sizes)).toBeGreaterThanOrEqual(8);
+  });
+
+  it('never leaves a day empty, whoever answers', () => {
+    for (const a of [pick(() => 0), pick((n) => Math.floor(n / 2)), pick((n) => n - 1), {}]) {
+      const { plan } = generatePlan(ruleset, library, a, { id: 't' });
+      for (let d = 0; d <= 90; d++) {
+        expect(tasksForDate(ruleset, library, plan, '2026-01-01', addDays('2026-01-01', d)).length).toBeGreaterThanOrEqual(3);
+      }
+    }
+  });
+
+  it('gives goals more room', () => {
+    const mid = pick((n) => Math.floor(n / 2));
+    expect(size({ ...mid, goals: ['skin', 'fitness', 'energy', 'eating', 'grooming', 'style', 'confidence'] })).toBeGreaterThan(size(mid));
+  });
+});
+
 describe('schedule', () => {
   const start = '2026-01-05'; // a Monday
   const { plan } = generatePlan(ruleset, library, beginner, { id: 'p' });
