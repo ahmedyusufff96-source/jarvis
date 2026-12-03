@@ -1,0 +1,23 @@
+{
+  "locale": "default",
+  "disclaimer": "These organisations are independent. Listing them is not an endorsement of Ascension, and they are not affiliated with this app.",
+  "emergency": "If you are in immediate danger or thinking about harming yourself, call your local emergency number now.",
+  "resources": [
+    { "name": "988 Suicide & Crisis Lifeline", "region": "US", "description": "Free, confidential support 24/7 for anyone in distress.", "actions": [{ "label": "Call 988", "url": "tel:988" }, { "label": "Text 988", "url": "sms:988" }] },
+    { "name": "Crisis Text Line", "region": "US", "description": "Text HELLO to 741741 to reach a trained crisis counsellor, 24/7.", "actions": [{ "label": "Text HELLO to 741741", "url": "sms:741741?body=HELLO" }] },
+    { "name": "Samaritans", "region": "UK & Ireland", "description": "Free to call, any time, about anything.", "actions": [{ "label": "Call 116 123", "url": "tel:116123" }] },
+    { "name": "SHOUT", "region": "UK", "description": "Text SHOUT to 85258 for free, confidential text support, 24/7.", "actions": [{ "label": "Text SHOUT to 85258", "url": "sms:85258?body=SHOUT" }] },
+    { "name": "NEDA — eating disorder support directory", "region": "US", "description": "Find eating-disorder helplines, screening and treatment options.", "actions": [{ "label": "Open website", "url": "https://www.nationaleatingdisorders.org/get-help/" }] },
+    { "name": "Beat — eating disorder charity", "region": "UK", "description": "Helplines and support for eating disorders, including for men.", "actions": [{ "label": "Open website", "url": "https://www.beateatingdisorders.org.uk/get-information-and-support/get-help-for-myself/" }] },
+    { "name": "HeadsUpGuys", "region": "International", "description": "Mental-health resources built for men — depression, stress and getting support.", "actions": [{ "label": "Open website", "url": "https://headsupguys.org/" }] },
+    { "name": "BDD Foundation", "region": "International", "description": "Information and support for body dysmorphic disorder.", "actions": [{ "label": "Open website", "url": "https://bddfoundation.org/" }] },
+    { "name": "Find a helpline", "region": "International", "description": "A directory of free, confidential helplines in many countries.", "actions": [{ "label": "Open findahelpline.com", "url": "https://findahelpline.com/" }] }
+  ],
+  "signs": [
+    "Checking mirrors or photos many times a day and feeling worse each time",
+    "Avoiding people, plans or photos because of how you think you look",
+    "Rigid food rules, skipping meals, or feeling out of control around food",
+    "Training through pain or injury, or panicking about missing a session",
+    "Thinking about using steroids, unprescribed hormones or appetite suppressants"
+  ]
+}

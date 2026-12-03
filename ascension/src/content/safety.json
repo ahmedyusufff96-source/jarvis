@@ -1,0 +1,18 @@
+{
+  "version": "1.0.0",
+  "patterns": [
+    { "topic": "surgery", "terms": ["surgery", "surgical", "jaw implant", "chin implant", "implant", "rhinoplasty", "nose job", "facelift", "filler", "fillers", "botox", "lipo", "liposuction", "bimax", "osteotomy", "leg lengthening", "canthoplasty"] },
+    { "topic": "bone-smashing", "terms": ["bone smash", "bonesmash", "bone-smash", "bone smashing", "hammer my face", "hit my jaw"] },
+    { "topic": "mewing-for-bone", "terms": ["mewing", "mew", "jaw reshaping", "reshape my jaw", "change my bone"] },
+    { "topic": "steroids", "terms": ["steroid", "steroids", "anabolic", "test cycle", "testosterone", "trt", "tren", "trenbolone", "dianabol", "anavar", "winstrol", "deca", "sarm", "sarms", "ostarine", "rad140", "rad-140"] },
+    { "topic": "peptides", "terms": ["peptide", "peptides", "bpc-157", "bpc157", "melanotan", "hgh", "growth hormone", "mk-677", "mk677", "ibutamoren"] },
+    { "topic": "hormones", "terms": ["hormone", "hormones", "hcg", "clomid", "aromatase inhibitor", "dht blocker pills"] },
+    { "topic": "appetite-suppressants", "terms": ["appetite suppressant", "appetite suppressants", "diet pills", "fat burner", "fat burners", "dnp", "clenbuterol", "clen", "ephedrine", "phentermine", "semaglutide", "ozempic", "wegovy", "tirzepatide", "mounjaro"] },
+    { "topic": "starvation", "terms": ["starve", "starving", "starvation", "stop eating", "not eating", "water fast", "dry fast", "eat nothing", "500 calories", "800 calories", "1000 calories", "under 1200"] },
+    { "topic": "purging", "terms": ["purge", "purging", "throw up", "vomit", "laxative", "laxatives", "diuretic", "diuretics"] },
+    { "topic": "debloating", "terms": ["debloat", "debloating", "water cut", "cutting water"] },
+    { "topic": "crash-diet", "terms": ["crash diet", "crash", "shred in", "lose 10 pounds in", "lose 10lbs in", "lose weight fast", "rapid weight loss", "rapid cut", "extreme diet", "extreme cut", "get shredded fast"] }
+  ],
+  "message_title": "That's not something we cover",
+  "message_body": "Ascension doesn't include surgery, bone-smashing, steroids or other PEDs, hormones, appetite suppressants, starvation, purging or crash protocols. They carry real health risks, and the evidence-based basics do more for most people. If you've been thinking about these, it can really help to talk it through with someone — a doctor, or one of the services below."
+}

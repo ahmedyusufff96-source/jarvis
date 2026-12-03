@@ -1,0 +1,1543 @@
+{
+  "content_version": "1.0.0",
+  "categories": [
+    {
+      "key": "starting_point",
+      "title": "Your Starting Point",
+      "blurb": "Where you are today, described plainly. No scores."
+    },
+    {
+      "key": "mindset",
+      "title": "Mindset & Consistency",
+      "blurb": "Habits that survive bad weeks."
+    },
+    {
+      "key": "facial",
+      "title": "Facial Aesthetics",
+      "blurb": "Non-surgical: skincare, grooming, posture, expression."
+    },
+    {
+      "key": "body",
+      "title": "Body & Leanness",
+      "blurb": "Strength, movement and recovery within WHO ranges."
+    },
+    {
+      "key": "diet",
+      "title": "Diet",
+      "blurb": "Balanced, sustainable eating. No crash protocols."
+    },
+    {
+      "key": "skin_hair",
+      "title": "Skin, Hair & Grooming",
+      "blurb": "Dermatologist-consensus basics."
+    },
+    {
+      "key": "style",
+      "title": "Style & Presence",
+      "blurb": "Fit, colour and how you carry yourself."
+    }
+  ],
+  "modules": [
+    {
+      "slug": "orientation",
+      "title": "Orientation: How the 90 Days Work",
+      "category": "starting_point",
+      "phase": "foundation",
+      "difficulty": "beginner",
+      "tags": [
+        "core"
+      ],
+      "minutes": 4,
+      "summary": "Four phases, a short daily checklist, and check-ins every 30 days. Here is the shape of it.",
+      "body": [
+        {
+          "p": "Ascension runs for 90 days across four phases: Foundation (days 0–21), Build (22–45), Refine (46–69) and Peak (70–90). Each phase adds a little, never a lot."
+        },
+        {
+          "h": "What a day looks like",
+          "bullets": [
+            "A short checklist — usually 4 to 6 actions, most under 5 minutes.",
+            "Missing a day is normal. Streaks bend rather than break here: there is a grace window and streak freezes.",
+            "Progress photos are optional and private. You choose whether they ever leave your phone."
+          ]
+        },
+        {
+          "h": "What this is not",
+          "p": "There is no attractiveness score, no ranking and no comparison with anyone else. The only person you are measured against is the one who started on Day 0 — and only on things you chose to track."
+        },
+        {
+          "h": "One honest rule",
+          "p": "If something in the program would not actually make your life better, skip it. The plan serves you, not the other way round."
+        }
+      ],
+      "source": "Program design",
+      "tasks": [
+        {
+          "key": "orientation-read",
+          "title": "Read the orientation",
+          "cadence": "once",
+          "est_minutes": 4,
+          "instructions": "Open this module and read it through once. That's it."
+        }
+      ]
+    },
+    {
+      "slug": "baseline-snapshot",
+      "title": "Your Day 0 Snapshot",
+      "category": "starting_point",
+      "phase": "foundation",
+      "difficulty": "beginner",
+      "tags": [
+        "core"
+      ],
+      "minutes": 6,
+      "summary": "Record how things feel today so Day 30 has something honest to compare against.",
+      "body": [
+        {
+          "p": "Your Day 0 check-in captures a few self-ratings (energy, sleep, confidence and so on), optional measurements and an optional private photo. It is a reference point, not a verdict."
+        },
+        {
+          "h": "Why self-ratings, not scores",
+          "p": "How you feel about your energy or your routine is something you can actually change and notice. A number from an algorithm about your face is neither useful nor accurate, so we never produce one."
+        },
+        {
+          "h": "Measurements are optional",
+          "p": "If tracking weight or waist makes you anxious, leave them blank. Many people get more out of tracking actions (sessions done, nights of 7+ hours) than outcomes."
+        }
+      ],
+      "source": "Program design",
+      "tasks": [
+        {
+          "key": "day0-checkin",
+          "title": "Complete your Day 0 check-in",
+          "cadence": "once",
+          "est_minutes": 5,
+          "instructions": "Go to Progress → Check-ins → Day 0. Rate how things feel, add anything you want to track, write one line about why you started."
+        }
+      ]
+    },
+    {
+      "slug": "why-reflection",
+      "title": "The 'Would This Improve My Life?' Test",
+      "category": "mindset",
+      "phase": "foundation",
+      "difficulty": "beginner",
+      "tags": [
+        "core",
+        "reflection"
+      ],
+      "minutes": 5,
+      "summary": "A filter for every habit: does this make my actual life better — energy, health, relationships, self-respect?",
+      "body": [
+        {
+          "p": "Self-improvement goes sideways when the goal becomes the mirror instead of the life. Before adding any habit, ask: if I did this for 90 days, would my days actually be better?"
+        },
+        {
+          "h": "Good signs",
+          "bullets": [
+            "You'd keep doing it even if nobody noticed.",
+            "It gives you energy, calm or competence.",
+            "It makes you more present with people, not less."
+          ]
+        },
+        {
+          "h": "Warning signs",
+          "bullets": [
+            "Checking the mirror or photos more and feeling worse each time.",
+            "Avoiding plans because of how you think you look.",
+            "Rules about food or training that feel compulsory rather than chosen."
+          ]
+        },
+        {
+          "p": "If the warning signs sound familiar, the Support screen (the shield icon, always top-right) has people who can help. Talking to someone is a strength move, not a failure."
+        }
+      ],
+      "source": "Adapted from body-image and habit research; see Support resources",
+      "tasks": [
+        {
+          "key": "why-journal",
+          "title": "Write one line: why this matters to me",
+          "cadence": "weekly",
+          "weekday": 0,
+          "est_minutes": 2,
+          "instructions": "One sentence about what you want your days to feel like — not how you want to look."
+        }
+      ]
+    },
+    {
+      "slug": "habit-stacking",
+      "title": "Habit Stacking & Tiny Starts",
+      "category": "mindset",
+      "phase": "foundation",
+      "difficulty": "beginner",
+      "tags": [
+        "core"
+      ],
+      "minutes": 5,
+      "summary": "Attach each new habit to one you already do, and make the first version embarrassingly small.",
+      "body": [
+        {
+          "p": "Habits form through repetition in a stable context. The fastest way to get a stable context is to attach the new action to something that already happens every day."
+        },
+        {
+          "h": "The formula",
+          "p": "After I [existing habit], I will [new tiny habit]. After I brush my teeth, I will apply moisturiser. After I make coffee, I will drink a glass of water."
+        },
+        {
+          "h": "Make it tiny",
+          "p": "Two push-ups beats a 60-minute plan you skip. On low days, do the smallest version and count it. The identity ('I'm someone who shows up') matters more than the volume."
+        },
+        {
+          "h": "Expect it to take a while",
+          "p": "Research on habit formation finds automaticity takes weeks to months, varying widely by person and habit. Missing one day does not reset the process."
+        }
+      ],
+      "source": "Lally et al. 2010, Eur J Soc Psychol; behaviour-change literature",
+      "tasks": [
+        {
+          "key": "stack-plan",
+          "title": "Pick one anchor for a new habit",
+          "cadence": "once",
+          "est_minutes": 3,
+          "instructions": "Write: After I ___, I will ___. Keep the second blank under two minutes."
+        }
+      ]
+    },
+    {
+      "slug": "sleep-foundations",
+      "title": "Sleep: The Multiplier",
+      "category": "mindset",
+      "phase": "foundation",
+      "difficulty": "beginner",
+      "tags": [
+        "core",
+        "sleep"
+      ],
+      "minutes": 6,
+      "summary": "Adults need 7+ hours. Sleep affects skin, appetite, training recovery and mood more than any product.",
+      "body": [
+        {
+          "p": "Health bodies recommend adults get at least 7 hours a night. Short sleep is linked to worse mood, increased appetite, weaker training recovery and duller-looking skin."
+        },
+        {
+          "h": "The basics that actually move the needle",
+          "bullets": [
+            "Same wake time daily, weekends included (within an hour).",
+            "Daylight in your eyes within an hour of waking.",
+            "Caffeine cut-off roughly 8 hours before bed.",
+            "Screens dimmed or away 30–60 minutes before sleep.",
+            "Cool, dark, quiet room."
+          ]
+        },
+        {
+          "h": "When to get help",
+          "p": "Loud snoring, gasping, or feeling exhausted despite enough time in bed can be signs of a sleep disorder. A GP or doctor can help — it's common and treatable."
+        }
+      ],
+      "source": "AASM/SRS adult sleep recommendation (7+ h); NHS sleep guidance",
+      "tasks": [
+        {
+          "key": "wake-time",
+          "title": "Wake within an hour of your set time",
+          "cadence": "daily",
+          "est_minutes": 0,
+          "instructions": "Consistency of wake time anchors your body clock more than bedtime does.",
+          "carry": true
+        },
+        {
+          "key": "screens-down",
+          "title": "Screens down 30 min before bed",
+          "cadence": "daily",
+          "est_minutes": 1,
+          "instructions": "Phone on charge outside arm's reach. Read, stretch, or just lie down."
+        }
+      ]
+    },
+    {
+      "slug": "progress-not-perfection",
+      "title": "Progress, Not Perfection",
+      "category": "mindset",
+      "phase": "build",
+      "difficulty": "beginner",
+      "tags": [
+        "reflection"
+      ],
+      "minutes": 4,
+      "summary": "How to handle a bad week without turning it into a bad month.",
+      "body": [
+        {
+          "p": "Everyone misses days. The difference between people who make progress and people who don't is mostly what they do the day after a miss."
+        },
+        {
+          "h": "Never miss twice",
+          "p": "One missed day is noise. Aim to make the next day count, even with the smallest version of each habit."
+        },
+        {
+          "h": "Talk to yourself like a coach",
+          "p": "Would you call a friend lazy for missing a workout during a hard week? Use the same voice on yourself. Self-compassion is linked with better follow-through, not less."
+        },
+        {
+          "p": "Your streak here decays rather than resetting, and your total showing-up days never go down. Nothing you've done disappears."
+        }
+      ],
+      "source": "Self-compassion research (Neff); habit literature",
+      "tasks": [
+        {
+          "key": "weekly-review",
+          "title": "2-minute weekly review",
+          "cadence": "weekly",
+          "weekday": 0,
+          "est_minutes": 2,
+          "instructions": "What went well? What got in the way? One thing to make easier next week."
+        }
+      ]
+    },
+    {
+      "slug": "social-confidence",
+      "title": "Confidence Is a Practice",
+      "category": "mindset",
+      "phase": "refine",
+      "difficulty": "intermediate",
+      "tags": [
+        "confidence"
+      ],
+      "minutes": 5,
+      "summary": "Confidence follows action. Small, repeated social reps build it faster than waiting to feel ready.",
+      "body": [
+        {
+          "p": "Confidence isn't a trait you either have or don't. It grows from evidence: doing slightly uncomfortable things and finding you survived them."
+        },
+        {
+          "h": "Small reps",
+          "bullets": [
+            "Say good morning to someone you usually walk past.",
+            "Ask a follow-up question in a conversation.",
+            "Share an opinion in a group, briefly.",
+            "Make a phone call you've been putting off."
+          ]
+        },
+        {
+          "h": "Shift attention outward",
+          "p": "Social anxiety tends to point attention at ourselves. Getting curious about the other person is both kinder and calmer."
+        },
+        {
+          "p": "If anxiety is stopping you doing things you want to do, CBT-based support is effective and widely available — see Support."
+        }
+      ],
+      "source": "CBT exposure principles; NHS social anxiety guidance",
+      "tasks": [
+        {
+          "key": "social-rep",
+          "title": "One small social rep",
+          "cadence": "daily",
+          "est_minutes": 2,
+          "instructions": "Pick one from the list in this module. Small counts."
+        }
+      ]
+    },
+    {
+      "slug": "skincare-basics",
+      "title": "Face Skincare: The 3-Step Routine",
+      "category": "facial",
+      "phase": "foundation",
+      "difficulty": "beginner",
+      "tags": [
+        "core",
+        "skin"
+      ],
+      "minutes": 6,
+      "summary": "Gentle cleanse, moisturise, daily SPF 30+. That's the dermatologist consensus for most skin.",
+      "body": [
+        {
+          "p": "Most men need three things, not ten. The American Academy of Dermatology's basics: wash gently, moisturise for your skin type, and use broad-spectrum SPF 30+ every day."
+        },
+        {
+          "h": "Morning",
+          "bullets": [
+            "Rinse or gentle cleanser — lukewarm water, fingertips, no scrubbing.",
+            "Moisturiser suited to your skin (gel for oily, cream for dry).",
+            "Broad-spectrum SPF 30+, even when it's cloudy. Many moisturisers include it."
+          ]
+        },
+        {
+          "h": "Evening",
+          "bullets": [
+            "Gentle cleanser to remove the day's oil, sweat and sunscreen.",
+            "Moisturiser."
+          ]
+        },
+        {
+          "h": "Avoid",
+          "bullets": [
+            "Harsh scrubs and rubbing — they irritate skin.",
+            "Adding many new products at once. Introduce one at a time, two weeks apart."
+          ]
+        },
+        {
+          "p": "See a board-certified dermatologist for anything you're unhappy with, persistent acne, or any spot that changes, itches or bleeds."
+        }
+      ],
+      "source": "American Academy of Dermatology, skin care basics",
+      "tasks": [
+        {
+          "key": "am-routine",
+          "title": "Morning: cleanse → moisturise → SPF 30+",
+          "cadence": "daily",
+          "est_minutes": 3,
+          "instructions": "Lukewarm water, gentle hands, no scrubbing. SPF goes on last.",
+          "carry": true
+        },
+        {
+          "key": "pm-routine",
+          "title": "Evening: cleanse → moisturise",
+          "cadence": "daily",
+          "est_minutes": 2,
+          "instructions": "Remove the day's sunscreen and oil gently, then moisturise.",
+          "carry": true
+        }
+      ]
+    },
+    {
+      "slug": "posture-basics",
+      "title": "Posture & Neck Position",
+      "category": "facial",
+      "phase": "build",
+      "difficulty": "beginner",
+      "tags": [
+        "posture"
+      ],
+      "minutes": 5,
+      "summary": "How you hold your head and shoulders changes how you look in every photo — and how you feel.",
+      "body": [
+        {
+          "p": "Long hours at desks and phones pull the head forward and round the shoulders. Gentle mobility and awareness help you stand comfortably tall. This is about comfort and presence, not changing your bone structure — which no exercise can do."
+        },
+        {
+          "h": "Daily resets (2 minutes)",
+          "bullets": [
+            "Chin tucks: gently draw your chin straight back, hold 3 seconds, 10 reps.",
+            "Wall angels: back against a wall, slide arms up and down slowly, 10 reps.",
+            "Doorway chest stretch: 30 seconds each side."
+          ]
+        },
+        {
+          "h": "Screen setup",
+          "p": "Top of the monitor at eye level, phone raised toward eye height rather than head dropped to it."
+        },
+        {
+          "p": "If you have neck or back pain, numbness or tingling, see a physiotherapist or doctor rather than self-treating."
+        }
+      ],
+      "source": "General physiotherapy guidance (NHS, CSP)",
+      "tasks": [
+        {
+          "key": "posture-reset",
+          "title": "2-min posture reset",
+          "cadence": "daily",
+          "est_minutes": 2,
+          "instructions": "10 chin tucks, 10 wall angels, 30s doorway stretch per side."
+        }
+      ]
+    },
+    {
+      "slug": "facial-grooming",
+      "title": "Brows, Beard Lines & Details",
+      "category": "facial",
+      "phase": "build",
+      "difficulty": "beginner",
+      "tags": [
+        "grooming"
+      ],
+      "minutes": 5,
+      "summary": "Small, tidy details frame the face: neat brows, a defined neckline, trimmed nose and ear hair.",
+      "body": [
+        {
+          "h": "Brows",
+          "p": "Tidy, don't sculpt. Remove obvious strays between the brows and trim long hairs with small scissors after combing upward. Leave the natural shape."
+        },
+        {
+          "h": "Beard neckline",
+          "p": "Roughly one to two fingers above the Adam's apple, curving back toward the ears. Everything below gets shaved or trimmed short."
+        },
+        {
+          "h": "The rest",
+          "bullets": [
+            "Nose and ear hair: a dedicated trimmer, weekly.",
+            "Lips: keep them from cracking with a plain balm, especially in winter.",
+            "Teeth: brush twice daily for two minutes, clean between teeth daily, see a dentist regularly."
+          ]
+        }
+      ],
+      "source": "General grooming guidance; NHS oral health",
+      "tasks": [
+        {
+          "key": "detail-groom",
+          "title": "Weekly detail trim (brows, nose, ears, neckline)",
+          "cadence": "weekly",
+          "weekday": 6,
+          "est_minutes": 8,
+          "instructions": "Comb brows up, trim the long ones. Trim nose/ear hair. Re-line the neckline."
+        }
+      ]
+    },
+    {
+      "slug": "expression-presence",
+      "title": "Expression & Eye Contact",
+      "category": "facial",
+      "phase": "refine",
+      "difficulty": "beginner",
+      "tags": [
+        "confidence"
+      ],
+      "minutes": 4,
+      "summary": "A relaxed face and genuine eye contact read as warm and confident. Both are learnable.",
+      "body": [
+        {
+          "p": "Tension shows: a clenched jaw, a furrowed brow, lips pressed thin. A relaxed face is more approachable — and more comfortable."
+        },
+        {
+          "h": "Practise",
+          "bullets": [
+            "Jaw check: teeth apart, tongue resting, shoulders down. Do it at every red light or notification.",
+            "Eye contact: hold it for a natural beat when someone speaks, then look away briefly. Roughly a few seconds at a time is plenty.",
+            "Genuine smiles involve the eyes. Think of something you actually find funny or warm."
+          ]
+        },
+        {
+          "p": "'Mewing' is promoted online as a way to reshape the jaw, but there's no good evidence it changes adult bone structure, so we don't include it."
+        }
+      ],
+      "source": "Non-verbal communication research; general guidance",
+      "tasks": [
+        {
+          "key": "jaw-check",
+          "title": "Three relaxed-face check-ins today",
+          "cadence": "daily",
+          "est_minutes": 1,
+          "instructions": "Teeth apart, brow soft, shoulders down. Three times."
+        }
+      ]
+    },
+    {
+      "slug": "camera-confidence",
+      "title": "Photos: Light, Angle, Ease",
+      "category": "facial",
+      "phase": "peak",
+      "difficulty": "beginner",
+      "tags": [
+        "confidence"
+      ],
+      "minutes": 4,
+      "summary": "Most 'bad photos' are bad light and tension. A few simple adjustments help.",
+      "body": [
+        {
+          "p": "Front cameras at arm's length distort features (closer objects look bigger). It's optics, not your face."
+        },
+        {
+          "h": "Simple adjustments",
+          "bullets": [
+            "Face a window for soft, even light.",
+            "Camera at or slightly above eye level, not below.",
+            "Use the rear camera or step back and zoom slightly.",
+            "Exhale, relax your shoulders, think of something good."
+          ]
+        },
+        {
+          "p": "For your progress photos, consistency (same light, place, distance) matters more than flattering — that's how you see real change."
+        }
+      ],
+      "source": "Photography basics",
+      "tasks": [
+        {
+          "key": "photo-setup",
+          "title": "Set up your consistent photo spot",
+          "cadence": "once",
+          "est_minutes": 3,
+          "instructions": "Pick a spot facing a window. Note the distance. Use it for every progress photo."
+        }
+      ]
+    },
+    {
+      "slug": "move-daily",
+      "title": "Daily Movement: Walking First",
+      "category": "body",
+      "phase": "foundation",
+      "difficulty": "beginner",
+      "tags": [
+        "core",
+        "cardio"
+      ],
+      "minutes": 5,
+      "summary": "The WHO target is 150–300 minutes of moderate activity a week. Walking counts.",
+      "body": [
+        {
+          "p": "The World Health Organization recommends adults get 150–300 minutes of moderate aerobic activity per week (or 75–150 vigorous), plus muscle-strengthening on 2 or more days."
+        },
+        {
+          "h": "Start with walking",
+          "p": "Brisk walking — where you can talk but not sing — is moderate activity. 20–30 minutes a day gets most people to the target."
+        },
+        {
+          "h": "Make it easy",
+          "bullets": [
+            "Walk calls and podcasts.",
+            "Get off a stop early.",
+            "A 10-minute walk after meals also helps with digestion and blood sugar."
+          ]
+        }
+      ],
+      "source": "WHO Guidelines on Physical Activity and Sedentary Behaviour, 2020",
+      "tasks": [
+        {
+          "key": "walk",
+          "title": "Brisk walk, 20+ minutes",
+          "cadence": "daily",
+          "est_minutes": 20,
+          "instructions": "Pace where talking is fine but singing isn't. Can be split into two 10s.",
+          "carry": true
+        }
+      ]
+    },
+    {
+      "slug": "training-foundations",
+      "title": "Strength Training Foundations",
+      "category": "body",
+      "phase": "foundation",
+      "difficulty": "beginner",
+      "tags": [
+        "core",
+        "strength"
+      ],
+      "minutes": 8,
+      "summary": "Two or three full-body sessions a week, built on six movement patterns. Technique before load.",
+      "body": [
+        {
+          "p": "Strength training two or more days a week is part of the WHO guideline for good reason: it supports bone health, metabolism, posture and mood."
+        },
+        {
+          "h": "Six patterns",
+          "bullets": [
+            "Squat (goblet squat, bodyweight squat)",
+            "Hinge (Romanian deadlift, glute bridge)",
+            "Push (push-up, dumbbell press)",
+            "Pull (rows, band pull-aparts)",
+            "Carry (farmer's walk)",
+            "Core (plank, dead bug)"
+          ]
+        },
+        {
+          "h": "Session template (35–45 min)",
+          "p": "Warm up 5 minutes. Pick one exercise per pattern. 2–3 sets of 8–12 reps, stopping with 2–3 reps still in the tank. Rest 60–90 seconds."
+        },
+        {
+          "h": "Progress slowly",
+          "p": "When you can do all sets at the top of the rep range with good form, add a little weight or a rep next time. Slow progress is still progress."
+        },
+        {
+          "p": "If you have a heart condition, injury, or any chest pain or dizziness during exercise, stop and talk to a doctor before continuing."
+        }
+      ],
+      "source": "WHO 2020; ACSM resistance-training position stand",
+      "tasks": [
+        {
+          "key": "strength-a",
+          "title": "Full-body strength session",
+          "cadence": "weekly",
+          "weekday": 1,
+          "est_minutes": 40,
+          "instructions": "One exercise per pattern, 2–3 sets of 8–12, leave 2–3 reps in reserve.",
+          "carry": true
+        },
+        {
+          "key": "strength-b",
+          "title": "Full-body strength session",
+          "cadence": "weekly",
+          "weekday": 4,
+          "est_minutes": 40,
+          "instructions": "Same structure as Monday. Try one small progression.",
+          "carry": true
+        }
+      ]
+    },
+    {
+      "slug": "training-progression",
+      "title": "Progressive Overload, Sensibly",
+      "category": "body",
+      "phase": "build",
+      "difficulty": "intermediate",
+      "tags": [
+        "strength"
+      ],
+      "minutes": 6,
+      "summary": "Add a third session and simple tracking so progress is visible — without grinding yourself down.",
+      "body": [
+        {
+          "p": "Once the patterns feel familiar, a simple log turns guesswork into progress. Note exercise, weight and reps. Beat last time by a rep or a small weight jump — or match it on a tired day."
+        },
+        {
+          "h": "Three-day split option",
+          "p": "Keep it full-body three times a week, or try upper / lower / full. Either works; consistency matters more than the split."
+        },
+        {
+          "h": "How much is too much",
+          "bullets": [
+            "Persistent soreness beyond 72 hours, worsening sleep or irritability are signs to back off.",
+            "Joint pain (as opposed to muscle effort) means stop that exercise.",
+            "Take an easier week roughly every 4–8 weeks — halve the sets."
+          ]
+        }
+      ],
+      "source": "ACSM progression models; overtraining literature",
+      "tasks": [
+        {
+          "key": "strength-c",
+          "title": "Third strength session (optional)",
+          "cadence": "weekly",
+          "weekday": 6,
+          "est_minutes": 40,
+          "instructions": "Only if you're sleeping well and recovered. Otherwise take a walk."
+        },
+        {
+          "key": "log-session",
+          "title": "Log today's lifts",
+          "cadence": "weekly",
+          "weekday": 1,
+          "est_minutes": 2,
+          "instructions": "Exercise, weight, reps. Your future self wants to beat this."
+        }
+      ]
+    },
+    {
+      "slug": "training-advanced",
+      "title": "Periodised Training Block",
+      "category": "body",
+      "phase": "refine",
+      "difficulty": "advanced",
+      "tags": [
+        "strength",
+        "advanced"
+      ],
+      "minutes": 7,
+      "summary": "For experienced lifters: a 4-week block of volume, intensity and deload.",
+      "body": [
+        {
+          "p": "If you've trained consistently for a year or more, linear progress slows. A simple block structure keeps it moving."
+        },
+        {
+          "h": "4-week block",
+          "bullets": [
+            "Weeks 1–2: moderate weight, higher volume (3–4 × 8–10).",
+            "Week 3: heavier, lower volume (4 × 4–6), still leaving 1–2 reps in reserve.",
+            "Week 4: deload — same exercises, half the sets, lighter weight."
+          ]
+        },
+        {
+          "h": "Recovery is the program",
+          "p": "Sleep, protein within guidelines and rest days are when adaptation happens. More is not always better."
+        },
+        {
+          "p": "We never recommend anabolic steroids, PEDs, peptides or hormones. They carry serious health risks and are not part of this program."
+        }
+      ],
+      "source": "Periodisation literature; ACSM",
+      "tasks": [
+        {
+          "key": "block-session",
+          "title": "Block session (see week guidance)",
+          "cadence": "weekly",
+          "weekday": 3,
+          "est_minutes": 50,
+          "instructions": "Follow this week of the 4-week block. Deload weeks are not optional."
+        }
+      ]
+    },
+    {
+      "slug": "mobility-recovery",
+      "title": "Mobility & Recovery",
+      "category": "body",
+      "phase": "build",
+      "difficulty": "beginner",
+      "tags": [
+        "recovery"
+      ],
+      "minutes": 5,
+      "summary": "Ten minutes of mobility a few times a week keeps training comfortable and posture easy.",
+      "body": [
+        {
+          "p": "Recovery is where you get stronger. Light movement on rest days, decent sleep and mobility work help you keep showing up."
+        },
+        {
+          "h": "10-minute routine",
+          "bullets": [
+            "Cat-cow, 10 slow reps",
+            "World's greatest stretch, 5 per side",
+            "Hip flexor stretch, 30s per side",
+            "Thoracic rotations, 8 per side",
+            "Hamstring floss, 10 per side"
+          ]
+        }
+      ],
+      "source": "General physiotherapy and coaching practice",
+      "tasks": [
+        {
+          "key": "mobility",
+          "title": "10-minute mobility flow",
+          "cadence": "weekly",
+          "weekday": 2,
+          "est_minutes": 10,
+          "instructions": "Follow the routine in this module. Gentle range, no forcing."
+        },
+        {
+          "key": "mobility-2",
+          "title": "10-minute mobility flow",
+          "cadence": "weekly",
+          "weekday": 5,
+          "est_minutes": 10,
+          "instructions": "Same routine. Breathe slowly."
+        }
+      ]
+    },
+    {
+      "slug": "conditioning",
+      "title": "Conditioning: Heart & Lungs",
+      "category": "body",
+      "phase": "refine",
+      "difficulty": "intermediate",
+      "tags": [
+        "cardio"
+      ],
+      "minutes": 5,
+      "summary": "One or two harder cardio sessions a week, added on top of a walking base.",
+      "body": [
+        {
+          "p": "With a walking base in place, adding some vigorous activity improves fitness efficiently. Vigorous counts double toward the WHO target."
+        },
+        {
+          "h": "Options",
+          "bullets": [
+            "Intervals: 1 minute hard, 2 minutes easy, × 6–8 (bike, row, run, incline walk).",
+            "Steady 20–30 minute run, cycle or swim at a 'can speak in short phrases' effort.",
+            "A sport you enjoy — the best cardio is the one you'll do."
+          ]
+        },
+        {
+          "p": "Build gradually. Chest pain, unusual breathlessness or dizziness means stop and see a doctor."
+        }
+      ],
+      "source": "WHO 2020",
+      "tasks": [
+        {
+          "key": "intervals",
+          "title": "Cardio session (intervals or steady)",
+          "cadence": "weekly",
+          "weekday": 3,
+          "est_minutes": 25,
+          "instructions": "Pick one option from this module. Finish feeling worked, not wrecked."
+        }
+      ]
+    },
+    {
+      "slug": "peak-sustain",
+      "title": "Building a Routine That Outlasts the Program",
+      "category": "body",
+      "phase": "peak",
+      "difficulty": "beginner",
+      "tags": [
+        "core"
+      ],
+      "minutes": 5,
+      "summary": "Day 90 is a checkpoint, not a finish line. Decide what stays.",
+      "body": [
+        {
+          "p": "The point of 90 days isn't a dramatic reveal — it's a set of habits you can run on autopilot. In the Peak phase, decide which habits earned a permanent place."
+        },
+        {
+          "h": "Keep, adjust, drop",
+          "p": "Go through your daily list. Keep what you'd miss. Adjust what's useful but heavy. Drop what didn't pass the 'would this improve my life?' test."
+        },
+        {
+          "p": "Plan your week after Day 90 now, so momentum carries straight through."
+        }
+      ],
+      "source": "Program design",
+      "tasks": [
+        {
+          "key": "keep-list",
+          "title": "Write your 'keep' list",
+          "cadence": "once",
+          "est_minutes": 5,
+          "instructions": "Which 3–5 habits are staying after Day 90?"
+        }
+      ]
+    },
+    {
+      "slug": "plate-basics",
+      "title": "The Balanced Plate",
+      "category": "diet",
+      "phase": "foundation",
+      "difficulty": "beginner",
+      "tags": [
+        "core",
+        "nutrition"
+      ],
+      "minutes": 6,
+      "summary": "Half vegetables and fruit, a quarter protein, a quarter whole grains or starch. Simple and flexible.",
+      "body": [
+        {
+          "p": "You don't need a diet with a name. A balanced plate covers most of what matters."
+        },
+        {
+          "h": "The plate",
+          "bullets": [
+            "½ vegetables and fruit — variety of colours.",
+            "¼ protein — meat, fish, eggs, dairy, tofu, beans, lentils.",
+            "¼ whole grains or starchy foods — rice, potatoes, oats, wholemeal bread.",
+            "A little healthy fat — olive oil, nuts, seeds."
+          ]
+        },
+        {
+          "h": "Drinks",
+          "p": "Water first. Keep sugary drinks and alcohol occasional."
+        },
+        {
+          "p": "No food is forbidden here. Rigid rules tend to backfire; flexibility is more sustainable."
+        }
+      ],
+      "source": "NHS Eatwell Guide; Harvard Healthy Eating Plate",
+      "tasks": [
+        {
+          "key": "veg-two",
+          "title": "Vegetables or fruit at two meals",
+          "cadence": "daily",
+          "est_minutes": 0,
+          "instructions": "Frozen counts. Tinned counts. Any colour counts.",
+          "carry": true
+        }
+      ]
+    },
+    {
+      "slug": "protein-guidance",
+      "title": "Protein, Sensibly",
+      "category": "diet",
+      "phase": "build",
+      "difficulty": "beginner",
+      "tags": [
+        "nutrition"
+      ],
+      "minutes": 5,
+      "summary": "For people who strength train, around 1.2–1.6 g per kg of body weight per day is plenty.",
+      "body": [
+        {
+          "p": "Protein supports muscle repair. For active adults doing resistance training, guidance generally lands around 1.2–1.6 g per kg of body weight per day. More is not automatically better — beyond that range the benefit flattens out."
+        },
+        {
+          "h": "Easy ways to get there",
+          "bullets": [
+            "A palm-sized portion of protein at each meal.",
+            "Greek yoghurt, eggs, milk, tinned fish, beans and lentils are cheap and easy.",
+            "Protein powder is a convenience, not a requirement."
+          ]
+        },
+        {
+          "p": "If you have kidney disease or another medical condition, check with your doctor before increasing protein."
+        }
+      ],
+      "source": "ACSM/Academy of Nutrition and Dietetics/Dietitians of Canada joint position",
+      "tasks": [
+        {
+          "key": "protein-meals",
+          "title": "A protein source at each meal",
+          "cadence": "daily",
+          "est_minutes": 0,
+          "instructions": "Roughly a palm-sized portion. No weighing required."
+        }
+      ]
+    },
+    {
+      "slug": "hydration",
+      "title": "Hydration Without the Hype",
+      "category": "diet",
+      "phase": "foundation",
+      "difficulty": "beginner",
+      "tags": [
+        "nutrition"
+      ],
+      "minutes": 3,
+      "summary": "Drink regularly through the day; pale yellow urine is a simple guide.",
+      "body": [
+        {
+          "p": "The NHS suggests around 6–8 glasses of fluid a day for most people, more when it's hot or you're active. Water, milk, tea and coffee all count."
+        },
+        {
+          "p": "There's no need to force large volumes. Very high intakes can be harmful. Thirst and pale-yellow urine are reasonable guides."
+        }
+      ],
+      "source": "NHS Eatwell Guide",
+      "tasks": [
+        {
+          "key": "water-morning",
+          "title": "Glass of water with breakfast",
+          "cadence": "daily",
+          "est_minutes": 0,
+          "instructions": "Stack it on something you already do."
+        }
+      ]
+    },
+    {
+      "slug": "sustainable-change",
+      "title": "Sustainable Weight Change (Optional)",
+      "category": "diet",
+      "phase": "build",
+      "difficulty": "intermediate",
+      "tags": [
+        "nutrition",
+        "weight"
+      ],
+      "minutes": 7,
+      "summary": "If you want to lose or gain weight, aim for 0.5–2 lb a week at most. Slow is how it stays off.",
+      "body": [
+        {
+          "p": "Weight change is optional and not a requirement of this program. If it's one of your goals, the safe range is gradual: up to about 1–2 lb (0.5–0.9 kg) a week. A daily deficit of around 500 kcal is the aggressive end."
+        },
+        {
+          "h": "What we will and won't do",
+          "bullets": [
+            "The Targets tool will never suggest less than 1,500 kcal a day, and those numbers are rough floors — not prescriptions.",
+            "We won't set a goal weight in the underweight range.",
+            "No crash diets, fasting challenges, 'shred in X days', appetite suppressants, or 'debloating'."
+          ]
+        },
+        {
+          "h": "Check in with yourself",
+          "p": "If you're in a deficit and notice persistent fatigue, irritability, thinking about food constantly, or feeling cold all the time, ease off and talk to a doctor or dietitian."
+        },
+        {
+          "p": "For individualised targets, a registered dietitian or your doctor is the right person."
+        }
+      ],
+      "source": "NHS weight-loss guidance; CDC healthy weight; safety spec",
+      "tasks": [
+        {
+          "key": "mindful-meal",
+          "title": "Eat one meal without screens",
+          "cadence": "daily",
+          "est_minutes": 15,
+          "instructions": "Slower eating helps you notice fullness. No calorie counting required."
+        }
+      ]
+    },
+    {
+      "slug": "eating-out",
+      "title": "Real Life: Eating Out & Social Meals",
+      "category": "diet",
+      "phase": "refine",
+      "difficulty": "beginner",
+      "tags": [
+        "nutrition"
+      ],
+      "minutes": 4,
+      "summary": "Food is social. A healthy approach includes pizza with friends without guilt.",
+      "body": [
+        {
+          "p": "If a plan can't survive a birthday dinner, it isn't sustainable. Enjoy social meals; the next meal is just the next meal."
+        },
+        {
+          "h": "Light-touch habits",
+          "bullets": [
+            "Start with something with vegetables or protein.",
+            "Eat slowly enough to notice when you've had enough.",
+            "Alternate alcohol with water."
+          ]
+        },
+        {
+          "p": "If you find yourself skipping social events because of food rules, that's worth talking about — see Support."
+        }
+      ],
+      "source": "General dietetic guidance; eating-disorder prevention resources",
+      "tasks": [
+        {
+          "key": "meal-prep",
+          "title": "Plan or prep two easy meals",
+          "cadence": "weekly",
+          "weekday": 0,
+          "est_minutes": 20,
+          "instructions": "Make the healthy option the easy option for the week ahead."
+        }
+      ]
+    },
+    {
+      "slug": "skin-type",
+      "title": "Know Your Skin Type",
+      "category": "skin_hair",
+      "phase": "foundation",
+      "difficulty": "beginner",
+      "tags": [
+        "core",
+        "skin"
+      ],
+      "minutes": 4,
+      "summary": "Oily, dry, combination, sensitive or normal — it decides which products suit you.",
+      "body": [
+        {
+          "p": "The AAD describes five skin types. Knowing yours stops you buying products that fight your skin."
+        },
+        {
+          "bullets": [
+            "Oily: shiny, especially by midday; larger-looking pores. Gel moisturisers, non-comedogenic products.",
+            "Dry: tight, flaky or rough. Cream moisturisers, gentle cleansers.",
+            "Combination: oily T-zone, drier cheeks.",
+            "Sensitive: stings or reddens easily. Fragrance-free, minimal products.",
+            "Normal: comfortable, not very oily or dry."
+          ]
+        },
+        {
+          "h": "Quick test",
+          "p": "Wash with a gentle cleanser, pat dry, wait 30 minutes without applying anything. Notice where you feel tight or shiny."
+        }
+      ],
+      "source": "American Academy of Dermatology",
+      "tasks": [
+        {
+          "key": "skin-test",
+          "title": "Do the 30-minute skin type test",
+          "cadence": "once",
+          "est_minutes": 2,
+          "instructions": "Wash, pat dry, wait 30 minutes with nothing on, then notice tight vs shiny areas."
+        }
+      ]
+    },
+    {
+      "slug": "acne-basics",
+      "title": "Breakouts: What Helps",
+      "category": "skin_hair",
+      "phase": "build",
+      "difficulty": "beginner",
+      "tags": [
+        "skin"
+      ],
+      "minutes": 5,
+      "summary": "Gentle routine, hands off, OTC options like benzoyl peroxide or adapalene — and a dermatologist when it persists.",
+      "body": [
+        {
+          "p": "Acne is common at every age and very treatable. The AAD suggests a gentle routine and patience — most treatments take 6–8 weeks to show results."
+        },
+        {
+          "h": "Helps",
+          "bullets": [
+            "Wash twice daily and after sweating, gently.",
+            "Don't pick or pop — it raises the risk of scarring.",
+            "Over-the-counter options include benzoyl peroxide and adapalene gel. Start slowly; some dryness is common."
+          ]
+        },
+        {
+          "p": "If acne is painful, leaves marks, or isn't improving after a couple of months, a dermatologist has effective treatments. We don't diagnose or recommend prescription treatments in the app."
+        }
+      ],
+      "source": "American Academy of Dermatology acne guidance",
+      "tasks": [
+        {
+          "key": "hands-off",
+          "title": "Hands off your face today",
+          "cadence": "daily",
+          "est_minutes": 0,
+          "instructions": "Notice when you touch your face. No picking."
+        }
+      ]
+    },
+    {
+      "slug": "hair-care",
+      "title": "Hair Care & Finding Your Cut",
+      "category": "skin_hair",
+      "phase": "foundation",
+      "difficulty": "beginner",
+      "tags": [
+        "hair",
+        "grooming"
+      ],
+      "minutes": 5,
+      "summary": "A cut that suits your hair type, kept up every 3–6 weeks, does more than any product.",
+      "body": [
+        {
+          "h": "Washing",
+          "p": "Most people don't need shampoo daily. Two to four times a week suits many hair types; rinse on other days. Use conditioner on the lengths."
+        },
+        {
+          "h": "The cut",
+          "bullets": [
+            "Bring a photo to the barber of a cut on someone with similar hair texture.",
+            "Ask what will work with your hairline and how you style it in real life.",
+            "Book the next appointment before you leave: every 3–6 weeks for short cuts."
+          ]
+        },
+        {
+          "h": "Product",
+          "p": "Matte clay or paste for a natural look; pomade for shine. A pea-sized amount, worked through towel-dried hair."
+        }
+      ],
+      "source": "AAD hair care tips; general grooming",
+      "tasks": [
+        {
+          "key": "barber-book",
+          "title": "Book your next haircut",
+          "cadence": "once",
+          "est_minutes": 3,
+          "instructions": "Pick a date 3–6 weeks out and book it now."
+        }
+      ]
+    },
+    {
+      "slug": "hair-loss-basics",
+      "title": "Hair Thinning: The Honest Basics",
+      "category": "skin_hair",
+      "phase": "build",
+      "difficulty": "beginner",
+      "tags": [
+        "hair"
+      ],
+      "minutes": 6,
+      "summary": "Common, often genetic, and treatable. Education here; diagnosis and prescriptions from a dermatologist.",
+      "body": [
+        {
+          "p": "Male-pattern hair loss is extremely common and largely genetic. It's not a flaw — and plenty of people choose to embrace it with a short cut or a shave."
+        },
+        {
+          "h": "If you want to act",
+          "bullets": [
+            "Over-the-counter topical minoxidil is the widely available general-education option. It needs consistent use, results take months, and stopping usually reverses gains.",
+            "Finasteride is prescription-only and has real potential side effects. That's a conversation for a dermatologist, not an app.",
+            "Sudden, patchy or rapid hair loss should be checked by a doctor — it can have other causes."
+          ]
+        },
+        {
+          "p": "This is general education, not a diagnosis or a treatment plan. A board-certified dermatologist can tell you what's actually going on."
+        }
+      ],
+      "source": "American Academy of Dermatology hair loss guidance",
+      "tasks": [
+        {
+          "key": "scalp-sunscreen",
+          "title": "Protect your scalp in the sun",
+          "cadence": "weekly",
+          "weekday": 6,
+          "est_minutes": 1,
+          "instructions": "Hat or scalp-safe SPF if you're outside for long — especially with short or thinning hair."
+        }
+      ]
+    },
+    {
+      "slug": "shaving-beard",
+      "title": "Shaving & Beard Care",
+      "category": "skin_hair",
+      "phase": "build",
+      "difficulty": "beginner",
+      "tags": [
+        "grooming"
+      ],
+      "minutes": 5,
+      "summary": "Fewer razor bumps, a softer beard, less irritation.",
+      "body": [
+        {
+          "h": "Shaving (AAD tips)",
+          "bullets": [
+            "Wet skin and hair first; shave after a shower if you can.",
+            "Use a shaving cream or gel, and a sharp blade.",
+            "Shave in the direction of hair growth.",
+            "Rinse the blade after each stroke and replace it every 5–7 shaves.",
+            "Moisturise afterwards."
+          ]
+        },
+        {
+          "h": "Beards",
+          "bullets": [
+            "Wash the beard with a gentle cleanser and condition it — the skin underneath needs care too.",
+            "Beard oil softens coarse hair and reduces itch.",
+            "Trim every week or two to keep the shape."
+          ]
+        },
+        {
+          "p": "Persistent razor bumps (common with curly hair) are worth discussing with a dermatologist; a trimmer that leaves a little length often helps."
+        }
+      ],
+      "source": "American Academy of Dermatology shaving tips",
+      "tasks": [
+        {
+          "key": "beard-care",
+          "title": "Beard/shave care routine",
+          "cadence": "weekly",
+          "weekday": 3,
+          "est_minutes": 10,
+          "instructions": "Shave with the grain, or wash, condition and oil your beard, then trim the shape."
+        }
+      ]
+    },
+    {
+      "slug": "body-skin",
+      "title": "Body Skin, Hands & Nails",
+      "category": "skin_hair",
+      "phase": "refine",
+      "difficulty": "beginner",
+      "tags": [
+        "skin",
+        "grooming"
+      ],
+      "minutes": 4,
+      "summary": "Moisturise after showering, look after your hands, keep nails short and clean.",
+      "body": [
+        {
+          "bullets": [
+            "Shorter, warm (not hot) showers are easier on skin.",
+            "Moisturise within a few minutes of drying off to lock in water.",
+            "Keep nails short and clean; push cuticles back gently rather than cutting them.",
+            "Deodorant or antiperspirant daily; wash workout clothes promptly."
+          ]
+        },
+        {
+          "p": "Check your skin monthly for any mole that's new, changing, itching or bleeding — and get it looked at."
+        }
+      ],
+      "source": "American Academy of Dermatology",
+      "tasks": [
+        {
+          "key": "body-moisturise",
+          "title": "Moisturise after your shower",
+          "cadence": "daily",
+          "est_minutes": 1,
+          "instructions": "Within a few minutes of towelling off."
+        },
+        {
+          "key": "nails",
+          "title": "Trim nails",
+          "cadence": "weekly",
+          "weekday": 0,
+          "est_minutes": 5,
+          "instructions": "Short and clean, straight across for toenails."
+        }
+      ]
+    },
+    {
+      "slug": "skin-check",
+      "title": "Monthly Skin Self-Check",
+      "category": "skin_hair",
+      "phase": "peak",
+      "difficulty": "beginner",
+      "tags": [
+        "skin"
+      ],
+      "minutes": 3,
+      "summary": "Two minutes a month to notice moles that change. Early checks matter.",
+      "body": [
+        {
+          "p": "The AAD recommends checking your skin regularly. Use a mirror for your back or ask someone you trust."
+        },
+        {
+          "h": "The ABCDEs to watch",
+          "bullets": [
+            "Asymmetry",
+            "Border irregular",
+            "Colour varies",
+            "Diameter larger than a pencil eraser",
+            "Evolving — any change in size, shape or colour"
+          ]
+        },
+        {
+          "p": "Anything new, changing, itching or bleeding: see a doctor or dermatologist. This is a check, not a diagnosis."
+        }
+      ],
+      "source": "American Academy of Dermatology skin self-exam",
+      "tasks": [
+        {
+          "key": "skin-selfcheck",
+          "title": "Monthly skin self-check",
+          "cadence": "once",
+          "est_minutes": 3,
+          "instructions": "Full-body check with a mirror. Note anything new or changing for a doctor."
+        }
+      ]
+    },
+    {
+      "slug": "fit-fundamentals",
+      "title": "Fit Is Everything",
+      "category": "style",
+      "phase": "foundation",
+      "difficulty": "beginner",
+      "tags": [
+        "core",
+        "style"
+      ],
+      "minutes": 6,
+      "summary": "Clothes that fit your current body look better than expensive clothes that don't.",
+      "body": [
+        {
+          "p": "Fit matters more than brand, price or trend. Dress the body you have today — not the one you might have in 90 days."
+        },
+        {
+          "h": "Quick fit checks",
+          "bullets": [
+            "Shoulders: the seam sits at your shoulder bone.",
+            "T-shirts: sleeves end mid-bicep; hem around the middle of your fly.",
+            "Shirts: you can button it without pulling across the chest.",
+            "Trousers: little or no break at the shoe; no excess fabric pooling.",
+            "Jackets: you can comfortably cross your arms."
+          ]
+        },
+        {
+          "p": "A tailor can take in waists and shorten sleeves or hems cheaply. It's the best-value upgrade in style."
+        }
+      ],
+      "source": "General menswear guidance",
+      "tasks": [
+        {
+          "key": "wardrobe-audit",
+          "title": "Wardrobe audit: try on 5 items",
+          "cadence": "once",
+          "est_minutes": 15,
+          "instructions": "Use the fit checks. Keep, tailor, or donate."
+        }
+      ]
+    },
+    {
+      "slug": "capsule-wardrobe",
+      "title": "A Small, Reliable Wardrobe",
+      "category": "style",
+      "phase": "build",
+      "difficulty": "beginner",
+      "tags": [
+        "style"
+      ],
+      "minutes": 5,
+      "summary": "A handful of versatile basics in neutral colours, so getting dressed takes no thought.",
+      "body": [
+        {
+          "h": "Core pieces",
+          "bullets": [
+            "Plain tees in white, grey, navy, black.",
+            "One or two Oxford or casual button-down shirts.",
+            "Dark straight or slim jeans; chinos in navy or stone.",
+            "A knit (crew or quarter-zip).",
+            "An everyday jacket: overshirt, bomber, or chore coat.",
+            "Clean minimal trainers and one pair of leather shoes or boots."
+          ]
+        },
+        {
+          "h": "Buy slowly",
+          "p": "Replace as things wear out. Quality basics in the right fit beat a wardrobe of almost-right."
+        }
+      ],
+      "source": "General menswear guidance",
+      "tasks": [
+        {
+          "key": "outfit-lay",
+          "title": "Lay out tomorrow's outfit",
+          "cadence": "weekly",
+          "weekday": 0,
+          "est_minutes": 3,
+          "instructions": "Pick it the night before. One less decision in the morning."
+        }
+      ]
+    },
+    {
+      "slug": "colour-basics",
+      "title": "Colour That Works for You",
+      "category": "style",
+      "phase": "refine",
+      "difficulty": "beginner",
+      "tags": [
+        "style"
+      ],
+      "minutes": 4,
+      "summary": "Contrast and a few go-to colours make outfits look intentional.",
+      "body": [
+        {
+          "p": "Navy, grey, white, olive, and earth tones work for almost everyone and pair easily."
+        },
+        {
+          "h": "Contrast",
+          "p": "Higher contrast between your hair and skin often suits stronger contrast in outfits (navy and white). Lower contrast suits tonal outfits (stone, olive, tan)."
+        },
+        {
+          "h": "Test it",
+          "p": "Hold a few tops near your face in daylight. Which make you look awake and which look washed out? Trust that over any rule."
+        }
+      ],
+      "source": "General menswear guidance",
+      "tasks": [
+        {
+          "key": "colour-test",
+          "title": "Daylight colour test with 4 tops",
+          "cadence": "once",
+          "est_minutes": 5,
+          "instructions": "Hold each near your face by a window. Note which look best."
+        }
+      ]
+    },
+    {
+      "slug": "body-language",
+      "title": "Body Language & Presence",
+      "category": "style",
+      "phase": "refine",
+      "difficulty": "beginner",
+      "tags": [
+        "confidence"
+      ],
+      "minutes": 5,
+      "summary": "Take up your natural space, slow down, and make people feel listened to.",
+      "body": [
+        {
+          "bullets": [
+            "Stand with weight even, shoulders relaxed down, not pinned back.",
+            "Slow down movements and speech slightly — it reads as calm.",
+            "Keep hands visible and relaxed rather than in pockets or fidgeting.",
+            "Face people when they talk to you; nod; let them finish."
+          ]
+        },
+        {
+          "p": "Presence is mostly attention. The most magnetic person in the room is usually the one making others feel heard."
+        }
+      ],
+      "source": "Non-verbal communication research; general guidance",
+      "tasks": [
+        {
+          "key": "presence-practice",
+          "title": "One conversation, full attention",
+          "cadence": "daily",
+          "est_minutes": 5,
+          "instructions": "Phone away, face them, ask one follow-up question."
+        }
+      ]
+    },
+    {
+      "slug": "signature-style",
+      "title": "Signature Style & Scent",
+      "category": "style",
+      "phase": "peak",
+      "difficulty": "intermediate",
+      "tags": [
+        "style"
+      ],
+      "minutes": 4,
+      "summary": "A couple of consistent details — a watch, a jacket, a scent — make your style recognisably yours.",
+      "body": [
+        {
+          "p": "Once the basics fit, add one or two details you genuinely like: a watch, a particular jacket, a ring, a cap you always wear."
+        },
+        {
+          "h": "Scent",
+          "p": "Less is more — one or two sprays on the chest or neck. Test on skin and wait a few hours before buying; fragrance changes as it wears."
+        },
+        {
+          "p": "Style is self-expression. If it feels like a costume, it isn't yours yet."
+        }
+      ],
+      "source": "General menswear guidance",
+      "tasks": [
+        {
+          "key": "signature-pick",
+          "title": "Choose one signature detail",
+          "cadence": "once",
+          "est_minutes": 5,
+          "instructions": "Something you'd be happy to wear most days."
+        }
+      ]
+    }
+  ]
+}

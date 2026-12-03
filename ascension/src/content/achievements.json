@@ -1,0 +1,25 @@
+{
+  "achievements": [
+    { "key": "first-step", "title": "First Step", "description": "Completed your first action.", "icon": "spark", "criteria": { "type": "tasks_done", "count": 1 } },
+    { "key": "day-zero", "title": "Day Zero", "description": "Recorded your starting point.", "icon": "flag", "criteria": { "type": "milestone", "day": 0 } },
+    { "key": "three-days", "title": "Three in a Row", "description": "Showed up three days running.", "icon": "flame", "criteria": { "type": "streak", "count": 3 } },
+    { "key": "first-week", "title": "First Week", "description": "A seven-day streak. The habit is taking root.", "icon": "flame", "criteria": { "type": "streak", "count": 7 } },
+    { "key": "fortnight", "title": "Fortnight", "description": "Fourteen days in a row.", "icon": "flame", "criteria": { "type": "streak", "count": 14 } },
+    { "key": "month-strong", "title": "Month Strong", "description": "A thirty-day streak.", "icon": "crown", "criteria": { "type": "streak", "count": 30 } },
+    { "key": "ten-days", "title": "Ten Days Shown Up", "description": "Ten days with your checklist mostly done — not necessarily in a row.", "icon": "check", "criteria": { "type": "show_up_days", "count": 10 } },
+    { "key": "thirty-days", "title": "Thirty Days Shown Up", "description": "Thirty showing-up days in total.", "icon": "check", "criteria": { "type": "show_up_days", "count": 30 } },
+    { "key": "sixty-days", "title": "Sixty Days Shown Up", "description": "Sixty showing-up days in total.", "icon": "check", "criteria": { "type": "show_up_days", "count": 60 } },
+    { "key": "comeback", "title": "The Comeback", "description": "Got back on track after a break. That's the whole skill.", "icon": "return", "criteria": { "type": "comeback" } },
+    { "key": "all-seven", "title": "Full Spectrum", "description": "Completed an action in all seven areas.", "icon": "grid", "criteria": { "type": "all_categories" } },
+    { "key": "century", "title": "Century", "description": "One hundred actions completed.", "icon": "spark", "criteria": { "type": "tasks_done", "count": 100 } },
+    { "key": "first-photo", "title": "Snapshot", "description": "Took your first private progress photo.", "icon": "camera", "criteria": { "type": "photos", "count": 1 } },
+    { "key": "foundation-done", "title": "Foundation Laid", "description": "Reached the Build phase.", "icon": "layers", "criteria": { "type": "phase_reached", "phase": "build" } },
+    { "key": "refine-reached", "title": "Refinement", "description": "Reached the Refine phase.", "icon": "layers", "criteria": { "type": "phase_reached", "phase": "refine" } },
+    { "key": "peak-reached", "title": "Summit in Sight", "description": "Reached the Peak phase.", "icon": "mountain", "criteria": { "type": "phase_reached", "phase": "peak" } },
+    { "key": "day-30", "title": "Day 30", "description": "Completed your 30-day check-in.", "icon": "flag", "criteria": { "type": "milestone", "day": 30 } },
+    { "key": "day-60", "title": "Day 60", "description": "Completed your 60-day check-in.", "icon": "flag", "criteria": { "type": "milestone", "day": 60 } },
+    { "key": "ascended", "title": "Ascended", "description": "Completed the 90-day program and your final check-in.", "icon": "mountain", "criteria": { "type": "milestone", "day": 90 } },
+    { "key": "reflective", "title": "Reflective", "description": "Wrote reflections at two check-ins.", "icon": "pen", "criteria": { "type": "reflections", "count": 2 } },
+    { "key": "scholar", "title": "Scholar", "description": "Read ten modules in your plan.", "icon": "book", "criteria": { "type": "modules_read", "count": 10 } }
+  ]
+}

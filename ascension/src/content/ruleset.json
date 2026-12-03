@@ -1,0 +1,1162 @@
+{
+  "ruleset_version": "1.0.0",
+  "dimensions": [
+    "skin",
+    "fitness",
+    "grooming",
+    "diet",
+    "sleep",
+    "confidence",
+    "style"
+  ],
+  "dimension_labels": {
+    "skin": "Skin",
+    "fitness": "Training",
+    "grooming": "Grooming",
+    "diet": "Eating",
+    "sleep": "Sleep",
+    "confidence": "Confidence",
+    "style": "Style"
+  },
+  "bands": {
+    "low": [
+      0,
+      10
+    ],
+    "med": [
+      11,
+      24
+    ],
+    "high": [
+      25,
+      40
+    ]
+  },
+  "band_labels": {
+    "skin": {
+      "low": "Starting a routine",
+      "med": "Routine in place",
+      "high": "Dialled-in routine"
+    },
+    "fitness": {
+      "low": "New to training",
+      "med": "Some training experience",
+      "high": "Experienced lifter"
+    },
+    "grooming": {
+      "low": "Room for an easy routine",
+      "med": "Regular upkeep",
+      "high": "Well-kept routine"
+    },
+    "diet": {
+      "low": "Building regular meals",
+      "med": "Mixed, mostly okay",
+      "high": "Mostly balanced"
+    },
+    "sleep": {
+      "low": "Short or irregular sleep",
+      "med": "Decent sleep, some gaps",
+      "high": "Solid sleep"
+    },
+    "confidence": {
+      "low": "Building social ease",
+      "med": "Comfortable most days",
+      "high": "At ease socially"
+    },
+    "style": {
+      "low": "Starting with fit",
+      "med": "Some go-to pieces",
+      "high": "Enjoys style"
+    }
+  },
+  "questions": [
+    {
+      "key": "goals",
+      "type": "multi",
+      "prompt": "What would you most like to feel better about?",
+      "why": "Your picks get a little more room in your daily checklist. Choose any — or none.",
+      "skippable": true,
+      "choices": [
+        {
+          "value": "skin",
+          "label": "Skin",
+          "flags": [
+            "goal_skin_hair",
+            "goal_facial"
+          ]
+        },
+        {
+          "value": "fitness",
+          "label": "Strength & fitness",
+          "flags": [
+            "goal_body"
+          ]
+        },
+        {
+          "value": "energy",
+          "label": "Energy & sleep",
+          "flags": [
+            "goal_mindset"
+          ]
+        },
+        {
+          "value": "eating",
+          "label": "Eating well",
+          "flags": [
+            "goal_diet"
+          ]
+        },
+        {
+          "value": "grooming",
+          "label": "Grooming & hair",
+          "flags": [
+            "goal_skin_hair",
+            "goal_facial"
+          ]
+        },
+        {
+          "value": "style",
+          "label": "Style",
+          "flags": [
+            "goal_style"
+          ]
+        },
+        {
+          "value": "confidence",
+          "label": "Confidence",
+          "flags": [
+            "goal_mindset",
+            "goal_style"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "skin_routine",
+      "prompt": "What does your skincare look like right now?",
+      "why": "So we start with the right number of steps — usually fewer than you think.",
+      "choices": [
+        {
+          "value": "none",
+          "label": "Water, if anything",
+          "scores": {
+            "skin": 0
+          }
+        },
+        {
+          "value": "sometimes",
+          "label": "Face wash sometimes",
+          "scores": {
+            "skin": 6
+          }
+        },
+        {
+          "value": "basic",
+          "label": "Cleanser + moisturiser",
+          "scores": {
+            "skin": 16
+          }
+        },
+        {
+          "value": "full",
+          "label": "Daily routine including SPF",
+          "scores": {
+            "skin": 30
+          }
+        }
+      ]
+    },
+    {
+      "key": "skin_type",
+      "prompt": "How does your skin usually feel by midday?",
+      "why": "Skin type decides which products work with you, not against you.",
+      "skippable": true,
+      "choices": [
+        {
+          "value": "oily",
+          "label": "Shiny all over"
+        },
+        {
+          "value": "dry",
+          "label": "Tight or flaky"
+        },
+        {
+          "value": "combination",
+          "label": "Shiny forehead/nose, drier cheeks"
+        },
+        {
+          "value": "sensitive",
+          "label": "Easily red or stingy"
+        },
+        {
+          "value": "normal",
+          "label": "Comfortable"
+        },
+        {
+          "value": "unsure",
+          "label": "Honestly not sure",
+          "flags": [
+            "skin_unsure"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "breakouts",
+      "prompt": "Do breakouts bother you?",
+      "why": "Only so we can include the gentle, evidence-based basics if they do.",
+      "skippable": true,
+      "choices": [
+        {
+          "value": "often",
+          "label": "Often",
+          "flags": [
+            "breakouts"
+          ]
+        },
+        {
+          "value": "sometimes",
+          "label": "Now and then",
+          "flags": [
+            "breakouts"
+          ]
+        },
+        {
+          "value": "rarely",
+          "label": "Rarely"
+        }
+      ]
+    },
+    {
+      "key": "training_experience",
+      "prompt": "How much strength training have you done?",
+      "why": "So we start you at the right level and never over-prescribe.",
+      "choices": [
+        {
+          "value": "none",
+          "label": "None yet",
+          "scores": {
+            "fitness": 0
+          }
+        },
+        {
+          "value": "on_off",
+          "label": "On and off",
+          "scores": {
+            "fitness": 10
+          }
+        },
+        {
+          "value": "consistent",
+          "label": "Consistent for 1+ year",
+          "scores": {
+            "fitness": 30
+          }
+        }
+      ]
+    },
+    {
+      "key": "weekly_activity",
+      "prompt": "In a typical week, how active are you?",
+      "why": "Walking counts. This sets your movement starting point.",
+      "choices": [
+        {
+          "value": "sitting",
+          "label": "Mostly sitting",
+          "scores": {
+            "fitness": 0
+          },
+          "flags": [
+            "low_activity"
+          ]
+        },
+        {
+          "value": "some",
+          "label": "Some walking or sport",
+          "scores": {
+            "fitness": 4
+          }
+        },
+        {
+          "value": "active",
+          "label": "150+ active minutes",
+          "scores": {
+            "fitness": 8
+          }
+        }
+      ]
+    },
+    {
+      "key": "work_setup",
+      "prompt": "Most of your day is spent…",
+      "why": "Desk days and phone time change what posture work is useful.",
+      "skippable": true,
+      "choices": [
+        {
+          "value": "desk",
+          "label": "At a desk or on screens",
+          "flags": [
+            "desk"
+          ]
+        },
+        {
+          "value": "feet",
+          "label": "On my feet"
+        },
+        {
+          "value": "mixed",
+          "label": "A mix",
+          "flags": [
+            "desk"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "eating_pattern",
+      "prompt": "How would you describe your eating most weeks?",
+      "why": "No judgement — this just tells us whether to start with structure or fine-tuning.",
+      "choices": [
+        {
+          "value": "irregular",
+          "label": "Irregular, lots of takeaway",
+          "scores": {
+            "diet": 0
+          }
+        },
+        {
+          "value": "mixed",
+          "label": "A mix of both",
+          "scores": {
+            "diet": 10
+          }
+        },
+        {
+          "value": "balanced",
+          "label": "Mostly balanced, home-cooked",
+          "scores": {
+            "diet": 22
+          }
+        }
+      ]
+    },
+    {
+      "key": "veg",
+      "prompt": "Vegetables or fruit with meals?",
+      "why": "One of the simplest, highest-value habits — we'll build on what you already do.",
+      "choices": [
+        {
+          "value": "rarely",
+          "label": "Rarely",
+          "scores": {
+            "diet": 0
+          }
+        },
+        {
+          "value": "some",
+          "label": "Some days",
+          "scores": {
+            "diet": 5
+          }
+        },
+        {
+          "value": "most",
+          "label": "Most days",
+          "scores": {
+            "diet": 12
+          }
+        }
+      ]
+    },
+    {
+      "key": "weight_goal",
+      "prompt": "Is changing your weight one of your goals?",
+      "why": "Optional. If yes, we keep it gradual and inside mainstream safe ranges.",
+      "skippable": true,
+      "choices": [
+        {
+          "value": "no",
+          "label": "No"
+        },
+        {
+          "value": "lose",
+          "label": "Lose a little",
+          "flags": [
+            "weight_change"
+          ]
+        },
+        {
+          "value": "gain",
+          "label": "Gain a little",
+          "flags": [
+            "weight_change"
+          ]
+        },
+        {
+          "value": "unsure",
+          "label": "Not sure"
+        }
+      ]
+    },
+    {
+      "key": "sleep_hours",
+      "prompt": "On a typical night, how much do you sleep?",
+      "why": "Sleep affects skin, appetite, recovery and mood more than any product.",
+      "choices": [
+        {
+          "value": "lt6",
+          "label": "Under 6 hours",
+          "scores": {
+            "sleep": 0
+          }
+        },
+        {
+          "value": "6to7",
+          "label": "6–7 hours",
+          "scores": {
+            "sleep": 8
+          }
+        },
+        {
+          "value": "7to8",
+          "label": "7–8 hours",
+          "scores": {
+            "sleep": 18
+          }
+        },
+        {
+          "value": "8plus",
+          "label": "8+ hours",
+          "scores": {
+            "sleep": 20
+          }
+        }
+      ]
+    },
+    {
+      "key": "sleep_consistency",
+      "prompt": "Do you wake up around the same time each day?",
+      "why": "A consistent wake time is the single strongest anchor for your body clock.",
+      "choices": [
+        {
+          "value": "varies",
+          "label": "It varies a lot",
+          "scores": {
+            "sleep": 0
+          }
+        },
+        {
+          "value": "fairly",
+          "label": "Fairly consistent",
+          "scores": {
+            "sleep": 6
+          }
+        },
+        {
+          "value": "same",
+          "label": "Same time, give or take",
+          "scores": {
+            "sleep": 12
+          }
+        }
+      ]
+    },
+    {
+      "key": "grooming_routine",
+      "prompt": "Haircuts and grooming — where are you at?",
+      "why": "So we add only the upkeep you don't already have.",
+      "choices": [
+        {
+          "value": "rare",
+          "label": "Whenever I remember",
+          "scores": {
+            "grooming": 0
+          }
+        },
+        {
+          "value": "some",
+          "label": "A cut every couple of months",
+          "scores": {
+            "grooming": 12
+          }
+        },
+        {
+          "value": "regular",
+          "label": "Regular cuts and upkeep",
+          "scores": {
+            "grooming": 28
+          }
+        }
+      ]
+    },
+    {
+      "key": "facial_hair",
+      "prompt": "Facial hair?",
+      "why": "Shaving and beard care are different routines.",
+      "skippable": true,
+      "choices": [
+        {
+          "value": "clean",
+          "label": "Clean-shaven"
+        },
+        {
+          "value": "stubble",
+          "label": "Stubble"
+        },
+        {
+          "value": "beard",
+          "label": "Beard"
+        },
+        {
+          "value": "varies",
+          "label": "It varies"
+        }
+      ]
+    },
+    {
+      "key": "hair_concern",
+      "prompt": "Any hair thinning you'd like to understand better?",
+      "why": "If so, we'll include honest general education and point you to a dermatologist for anything more.",
+      "skippable": true,
+      "choices": [
+        {
+          "value": "yes",
+          "label": "Yes",
+          "flags": [
+            "hair_thinning"
+          ]
+        },
+        {
+          "value": "unsure",
+          "label": "Not sure",
+          "flags": [
+            "hair_thinning"
+          ]
+        },
+        {
+          "value": "no",
+          "label": "No"
+        }
+      ]
+    },
+    {
+      "key": "style_feel",
+      "prompt": "How do you feel about your clothes?",
+      "why": "We'll start with fit if that's useful, or skip straight to the details.",
+      "choices": [
+        {
+          "value": "unthought",
+          "label": "I don't really think about it",
+          "scores": {
+            "style": 0
+          }
+        },
+        {
+          "value": "some",
+          "label": "I have some go-to pieces",
+          "scores": {
+            "style": 12
+          }
+        },
+        {
+          "value": "enjoy",
+          "label": "I enjoy putting outfits together",
+          "scores": {
+            "style": 28
+          }
+        }
+      ]
+    },
+    {
+      "key": "social_ease",
+      "prompt": "Meeting new people usually feels…",
+      "why": "Confidence is a practice. This sets how gently we start.",
+      "choices": [
+        {
+          "value": "hard",
+          "label": "Hard",
+          "scores": {
+            "confidence": 0
+          }
+        },
+        {
+          "value": "okay",
+          "label": "Okay",
+          "scores": {
+            "confidence": 10
+          }
+        },
+        {
+          "value": "easy",
+          "label": "Easy",
+          "scores": {
+            "confidence": 22
+          }
+        }
+      ]
+    },
+    {
+      "key": "self_talk",
+      "prompt": "When you miss a goal, your inner voice is usually…",
+      "why": "How we talk to ourselves predicts whether we get back on track.",
+      "choices": [
+        {
+          "value": "harsh",
+          "label": "Pretty harsh",
+          "scores": {
+            "confidence": 0
+          },
+          "flags": [
+            "harsh_self_talk"
+          ]
+        },
+        {
+          "value": "neutral",
+          "label": "Neutral",
+          "scores": {
+            "confidence": 6
+          }
+        },
+        {
+          "value": "kind",
+          "label": "Encouraging",
+          "scores": {
+            "confidence": 12
+          }
+        }
+      ]
+    },
+    {
+      "key": "appearance_distress",
+      "prompt": "Lately, how much do worries about your appearance get in the way of daily life?",
+      "why": "Honest answers help us keep the plan healthy for you. This is private and never shown as a score.",
+      "skippable": true,
+      "choices": [
+        {
+          "value": "not",
+          "label": "Not really"
+        },
+        {
+          "value": "little",
+          "label": "A little"
+        },
+        {
+          "value": "lot",
+          "label": "Quite a lot",
+          "flags": [
+            "appearance_distress"
+          ]
+        }
+      ]
+    }
+  ],
+  "module_rules": [
+    {
+      "module_slug": "orientation",
+      "select_when": {
+        "always": true
+      },
+      "reason_text": "Everyone starts here — it explains how the 90 days fit together."
+    },
+    {
+      "module_slug": "baseline-snapshot",
+      "select_when": {
+        "always": true
+      },
+      "reason_text": "Your Day 0 check-in gives Day 30 something honest to compare against."
+    },
+    {
+      "module_slug": "why-reflection",
+      "select_when": {
+        "flags": [
+          "appearance_distress"
+        ]
+      },
+      "reason_text": "Because you said appearance worries get in the way, we're putting how your life feels ahead of how anything looks."
+    },
+    {
+      "module_slug": "why-reflection",
+      "select_when": {
+        "always": true
+      },
+      "reason_text": "A filter for every habit in your plan: would it actually improve your life?"
+    },
+    {
+      "module_slug": "habit-stacking",
+      "select_when": {
+        "always": true
+      },
+      "reason_text": "Small habits attached to existing ones are the most reliable way to make them stick."
+    },
+    {
+      "module_slug": "sleep-foundations",
+      "select_when": {
+        "sleep": [
+          "low",
+          "med"
+        ]
+      },
+      "reason_text": "Because you said you sleep {answer:sleep_hours} on a typical night."
+    },
+    {
+      "module_slug": "sleep-foundations",
+      "select_when": {
+        "flags": [
+          "goal_mindset"
+        ]
+      },
+      "reason_text": "Because you picked energy or confidence — sleep is the multiplier for both."
+    },
+    {
+      "module_slug": "progress-not-perfection",
+      "select_when": {
+        "flags": [
+          "harsh_self_talk"
+        ]
+      },
+      "reason_text": "Because you said your inner voice can be pretty harsh after a miss."
+    },
+    {
+      "module_slug": "progress-not-perfection",
+      "select_when": {
+        "always": true
+      },
+      "reason_text": "Every 90-day plan has bad weeks. This is how to keep them from becoming bad months."
+    },
+    {
+      "module_slug": "social-confidence",
+      "select_when": {
+        "confidence": [
+          "low",
+          "med"
+        ]
+      },
+      "reason_text": "Because you said meeting new people feels {answer:social_ease}."
+    },
+    {
+      "module_slug": "social-confidence",
+      "select_when": {
+        "flags": [
+          "goal_mindset"
+        ]
+      },
+      "reason_text": "Because you picked confidence or energy as something to feel better about."
+    },
+    {
+      "module_slug": "skincare-basics",
+      "select_when": {
+        "skin": [
+          "low",
+          "med"
+        ]
+      },
+      "reason_text": "Because your skincare right now is '{answer:skin_routine}', we're starting with the three-step basics."
+    },
+    {
+      "module_slug": "skincare-basics",
+      "select_when": {
+        "flags": [
+          "goal_skin_hair"
+        ]
+      },
+      "reason_text": "Because you chose skin as a focus, we're locking in the daily basics."
+    },
+    {
+      "module_slug": "posture-basics",
+      "select_when": {
+        "flags": [
+          "desk"
+        ]
+      },
+      "reason_text": "Because you said most of your day is spent '{answer:work_setup}'."
+    },
+    {
+      "module_slug": "facial-grooming",
+      "select_when": {
+        "grooming": [
+          "low",
+          "med"
+        ]
+      },
+      "reason_text": "Because you said grooming happens '{answer:grooming_routine}' — a weekly detail trim makes a quick difference."
+    },
+    {
+      "module_slug": "expression-presence",
+      "select_when": {
+        "confidence": [
+          "low",
+          "med"
+        ]
+      },
+      "reason_text": "Because you said meeting new people feels {answer:social_ease} — a relaxed face helps you feel as calm as you look."
+    },
+    {
+      "module_slug": "camera-confidence",
+      "select_when": {
+        "always": true
+      },
+      "reason_text": "Consistent light and setup make your private progress photos honest."
+    },
+    {
+      "module_slug": "move-daily",
+      "select_when": {
+        "flags": [
+          "low_activity"
+        ]
+      },
+      "reason_text": "Because you said you're '{answer:weekly_activity}', daily walking gets you toward the WHO target first."
+    },
+    {
+      "module_slug": "move-daily",
+      "select_when": {
+        "fitness": [
+          "low",
+          "med"
+        ]
+      },
+      "reason_text": "Walking builds the activity base everything else sits on."
+    },
+    {
+      "module_slug": "training-foundations",
+      "select_when": {
+        "fitness": [
+          "low",
+          "med"
+        ]
+      },
+      "reason_text": "Because you said your strength training is '{answer:training_experience}', we're starting with the fundamentals."
+    },
+    {
+      "module_slug": "training-progression",
+      "select_when": {
+        "fitness": [
+          "low",
+          "med"
+        ]
+      },
+      "reason_text": "Once the patterns feel familiar, simple tracking turns effort into visible progress."
+    },
+    {
+      "module_slug": "training-progression",
+      "select_when": {
+        "fitness": [
+          "high"
+        ]
+      },
+      "reason_text": "Because you've trained consistently, a log and smart volume keep progress moving."
+    },
+    {
+      "module_slug": "training-advanced",
+      "select_when": {
+        "fitness": [
+          "high"
+        ]
+      },
+      "reason_text": "Because you've trained consistently for a year or more, a structured block helps when linear progress slows."
+    },
+    {
+      "module_slug": "mobility-recovery",
+      "select_when": {
+        "always": true
+      },
+      "reason_text": "Recovery work keeps training comfortable and keeps you showing up."
+    },
+    {
+      "module_slug": "conditioning",
+      "select_when": {
+        "fitness": [
+          "med",
+          "high"
+        ]
+      },
+      "reason_text": "Because you've got an activity base, a harder cardio session improves fitness efficiently."
+    },
+    {
+      "module_slug": "conditioning",
+      "select_when": {
+        "flags": [
+          "goal_body"
+        ]
+      },
+      "reason_text": "Because you chose strength & fitness, we add a conditioning session once your base is built."
+    },
+    {
+      "module_slug": "peak-sustain",
+      "select_when": {
+        "always": true
+      },
+      "reason_text": "Day 90 is a checkpoint — this is where you decide what stays for good."
+    },
+    {
+      "module_slug": "plate-basics",
+      "select_when": {
+        "diet": [
+          "low",
+          "med"
+        ]
+      },
+      "reason_text": "Because you described your eating as '{answer:eating_pattern}', the balanced plate is the simplest place to start."
+    },
+    {
+      "module_slug": "protein-guidance",
+      "select_when": {
+        "fitness": [
+          "med",
+          "high"
+        ]
+      },
+      "reason_text": "Because you train, sensible protein supports recovery — within guideline ranges."
+    },
+    {
+      "module_slug": "protein-guidance",
+      "select_when": {
+        "flags": [
+          "goal_body"
+        ]
+      },
+      "reason_text": "Because you chose strength & fitness, we'll get protein right — sensibly."
+    },
+    {
+      "module_slug": "hydration",
+      "select_when": {
+        "diet": [
+          "low",
+          "med"
+        ]
+      },
+      "reason_text": "An easy win to stack onto breakfast."
+    },
+    {
+      "module_slug": "sustainable-change",
+      "select_when": {
+        "flags": [
+          "weight_change"
+        ]
+      },
+      "reason_text": "Because you said you'd like to {answer:weight_goal}, we'll keep it gradual and inside safe ranges."
+    },
+    {
+      "module_slug": "eating-out",
+      "select_when": {
+        "always": true
+      },
+      "reason_text": "A healthy approach has to survive real life — including dinner with friends."
+    },
+    {
+      "module_slug": "skin-type",
+      "select_when": {
+        "flags": [
+          "skin_unsure"
+        ]
+      },
+      "reason_text": "Because you said you're not sure of your skin type — a 30-minute test sorts it."
+    },
+    {
+      "module_slug": "skin-type",
+      "select_when": {
+        "skin": [
+          "low"
+        ]
+      },
+      "reason_text": "Knowing your skin type stops you buying products that fight your skin."
+    },
+    {
+      "module_slug": "acne-basics",
+      "select_when": {
+        "flags": [
+          "breakouts"
+        ]
+      },
+      "reason_text": "Because you said breakouts bother you {answer:breakouts}."
+    },
+    {
+      "module_slug": "hair-care",
+      "select_when": {
+        "grooming": [
+          "low",
+          "med"
+        ]
+      },
+      "reason_text": "Because you said haircuts happen '{answer:grooming_routine}' — a regular cut does more than any product."
+    },
+    {
+      "module_slug": "hair-loss-basics",
+      "select_when": {
+        "flags": [
+          "hair_thinning"
+        ]
+      },
+      "reason_text": "Because you said you'd like to understand hair thinning better ({answer:hair_concern})."
+    },
+    {
+      "module_slug": "shaving-beard",
+      "select_when": {
+        "always": true
+      },
+      "reason_text": "Because you said your facial hair is: {answer:facial_hair}."
+    },
+    {
+      "module_slug": "shaving-beard",
+      "select_when": {
+        "always": true
+      },
+      "reason_text": "Shaving or beard care — a few small changes mean less irritation."
+    },
+    {
+      "module_slug": "body-skin",
+      "select_when": {
+        "always": true
+      },
+      "reason_text": "Simple body-skin basics round out the routine."
+    },
+    {
+      "module_slug": "skin-check",
+      "select_when": {
+        "always": true
+      },
+      "reason_text": "Two minutes a month — the most important skin habit there is."
+    },
+    {
+      "module_slug": "fit-fundamentals",
+      "select_when": {
+        "style": [
+          "low",
+          "med"
+        ]
+      },
+      "reason_text": "Because you said '{answer:style_feel}' about clothes — fit is the fastest upgrade."
+    },
+    {
+      "module_slug": "capsule-wardrobe",
+      "select_when": {
+        "style": [
+          "low",
+          "med"
+        ]
+      },
+      "reason_text": "A small set of reliable basics means getting dressed takes no thought."
+    },
+    {
+      "module_slug": "colour-basics",
+      "select_when": {
+        "flags": [
+          "goal_style"
+        ]
+      },
+      "reason_text": "Because you chose style, we'll find the colours that work for you."
+    },
+    {
+      "module_slug": "colour-basics",
+      "select_when": {
+        "style": [
+          "med",
+          "high"
+        ]
+      },
+      "reason_text": "With fit sorted, colour makes outfits look intentional."
+    },
+    {
+      "module_slug": "body-language",
+      "select_when": {
+        "confidence": [
+          "low",
+          "med"
+        ]
+      },
+      "reason_text": "Because you said meeting new people feels {answer:social_ease} — presence is mostly attention, and attention is learnable."
+    },
+    {
+      "module_slug": "body-language",
+      "select_when": {
+        "flags": [
+          "goal_style"
+        ]
+      },
+      "reason_text": "Because you chose style or confidence — how you carry clothes matters as much as the clothes."
+    },
+    {
+      "module_slug": "signature-style",
+      "select_when": {
+        "style": [
+          "med",
+          "high"
+        ]
+      },
+      "reason_text": "Because you already enjoy clothes, a signature detail makes your style yours."
+    }
+  ],
+  "exclusions": [
+    {
+      "never_select_module_tagged": [
+        "advanced"
+      ],
+      "when": {
+        "fitness": [
+          "low",
+          "med"
+        ]
+      },
+      "why": "Never hand a newer lifter an advanced protocol."
+    },
+    {
+      "never_select_module_tagged": [
+        "weight"
+      ],
+      "when": {
+        "flags": [
+          "appearance_distress"
+        ]
+      },
+      "why": "When appearance worries are getting in the way, weight-change content stays out of the plan."
+    }
+  ],
+  "excluded_topics": [
+    "surgery",
+    "bone-smashing",
+    "mewing-for-bone",
+    "steroids",
+    "peds",
+    "peptides",
+    "hormones",
+    "appetite-suppressants",
+    "starvation",
+    "purging",
+    "debloating",
+    "crash-diet",
+    "rapid-cut",
+    "extreme"
+  ],
+  "ensure_every_category": true,
+  "phases": [
+    {
+      "key": "foundation",
+      "title": "Foundation",
+      "start_day": 0,
+      "end_day": 21,
+      "intent": "Small, daily basics. Prove to yourself you can show up."
+    },
+    {
+      "key": "build",
+      "title": "Build",
+      "start_day": 22,
+      "end_day": 45,
+      "intent": "Add structure and a little more challenge."
+    },
+    {
+      "key": "refine",
+      "title": "Refine",
+      "start_day": 46,
+      "end_day": 69,
+      "intent": "Tune what's working; add the details."
+    },
+    {
+      "key": "peak",
+      "title": "Peak",
+      "start_day": 70,
+      "end_day": 90,
+      "intent": "Consolidate. Decide what stays for good."
+    }
+  ],
+  "daily_task_cap": 6,
+  "once_task_window_days": 7
+}
